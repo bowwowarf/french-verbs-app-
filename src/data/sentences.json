@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "s001",
+    "sentenceTemplate": "Je ___ au marché tous les jours.",
+    "verbId": "aller",
+    "correctAnswer": "vais",
+    "correctTense": "present",
+    "choices": ["vais", "allais", "irai", "irais"]
+  },
+  {
+    "id": "s002",
+    "sentenceTemplate": "Tu ___ très courageux.",
+    "verbId": "etre",
+    "correctAnswer": "es",
+    "correctTense": "present",
+    "choices": ["es", "étais", "seras", "sois"]
+  },
+  {
+    "id": "s003",
+    "sentenceTemplate": "Elle ___ trois enfants.",
+    "verbId": "avoir",
+    "correctAnswer": "a",
+    "correctTense": "present",
+    "choices": ["a", "avait", "aura", "ait"]
+  },
+  {
+    "id": "s004",
+    "sentenceTemplate": "Nous ___ nos devoirs chaque soir.",
+    "verbId": "faire",
+    "correctAnswer": "faisons",
+    "correctTense": "present",
+    "choices": ["faisons", "faisions", "ferons", "ferions"]
+  },
+  {
+    "id": "s005",
+    "sentenceTemplate": "Vous ___ toujours la vérité.",
+    "verbId": "dire",
+    "correctAnswer": "dites",
+    "correctTense": "present",
+    "choices": ["dites", "disiez", "direz", "diriez"]
+  },
+  {
+    "id": "s006",
+    "sentenceTemplate": "Ils ___ le coucher de soleil depuis la terrasse.",
+    "verbId": "voir",
+    "correctAnswer": "voient",
+    "correctTense": "present",
+    "choices": ["voient", "voyaient", "verront", "verraient"]
+  },
+  {
+    "id": "s007",
+    "sentenceTemplate": "Je ___ parler français et anglais.",
+    "verbId": "savoir",
+    "correctAnswer": "sais",
+    "correctTense": "present",
+    "choices": ["sais", "savais", "saurai", "saurais"]
+  },
+  {
+    "id": "s008",
+    "sentenceTemplate": "Tu ___ venir si tu veux.",
+    "verbId": "pouvoir",
+    "correctAnswer": "peux",
+    "correctTense": "present",
+    "choices": ["peux", "pouvais", "pourras", "pourrais"]
+  },
+  {
+    "id": "s009",
+    "sentenceTemplate": "Il ___ partir avant midi.",
+    "verbId": "falloir",
+    "correctAnswer": "faut",
+    "correctTense": "present",
+    "choices": ["faut", "fallait", "faudra", "faudrait"]
+  },
+  {
+    "id": "s010",
+    "sentenceTemplate": "Nous ___ un café, s'il vous plaît.",
+    "verbId": "vouloir",
+    "correctAnswer": "voulons",
+    "correctTense": "present",
+    "choices": ["voulons", "voulions", "voudrons", "voudrions"]
+  },
+  {
+    "id": "s011",
+    "sentenceTemplate": "Ils ___ de Paris en train.",
+    "verbId": "venir",
+    "correctAnswer": "viennent",
+    "correctTense": "present",
+    "choices": ["viennent", "venaient", "viendront", "viendraient"]
+  },
+  {
+    "id": "s012",
+    "sentenceTemplate": "Tu ___ finir ce travail avant ce soir.",
+    "verbId": "devoir",
+    "correctAnswer": "dois",
+    "correctTense": "present",
+    "choices": ["dois", "devais", "devras", "devrais"]
+  },
+  {
+    "id": "s013",
+    "sentenceTemplate": "Je ___ que c'est une bonne idée.",
+    "verbId": "croire",
+    "correctAnswer": "crois",
+    "correctTense": "present",
+    "choices": ["crois", "croyais", "croirai", "croirais"]
+  },
+  {
+    "id": "s014",
+    "sentenceTemplate": "Elle ___ toujours des solutions créatives.",
+    "verbId": "trouver",
+    "correctAnswer": "trouve",
+    "correctTense": "present",
+    "choices": ["trouve", "trouvait", "trouvera", "trouverait"]
+  },
+  {
+    "id": "s015",
+    "sentenceTemplate": "Nous ___ des cadeaux à nos amis.",
+    "verbId": "donner",
+    "correctAnswer": "donnons",
+    "correctTense": "present",
+    "choices": ["donnons", "donnions", "donnerons", "donnerions"]
+  },
+  {
+    "id": "s016",
+    "sentenceTemplate": "Vous ___ le bus chaque matin.",
+    "verbId": "prendre",
+    "correctAnswer": "prenez",
+    "correctTense": "present",
+    "choices": ["prenez", "preniez", "prendrez", "prendriez"]
+  },
+  {
+    "id": "s017",
+    "sentenceTemplate": "Tu ___ très bien le français.",
+    "verbId": "parler",
+    "correctAnswer": "parles",
+    "correctTense": "present",
+    "choices": ["parles", "parlais", "parleras", "parlerais"]
+  },
+  {
+    "id": "s018",
+    "sentenceTemplate": "J'___ la musique classique.",
+    "verbId": "aimer",
+    "correctAnswer": "aime",
+    "correctTense": "present",
+    "choices": ["aime", "aimais", "aimerai", "aimerais"]
+  },
+  {
+    "id": "s019",
+    "sentenceTemplate": "Nous ___ nos vacances en Italie.",
+    "verbId": "passer",
+    "correctAnswer": "passons",
+    "correctTense": "present",
+    "choices": ["passons", "passions", "passerons", "passerions"]
+  },
+  {
+    "id": "s020",
+    "sentenceTemplate": "Il ___ son manteau sur la chaise.",
+    "verbId": "mettre",
+    "correctAnswer": "met",
+    "correctTense": "present",
+    "choices": ["met", "mettait", "mettra", "mettrait"]
+  },
+  {
+    "id": "s021",
+    "sentenceTemplate": "Je ___ des informations au guichet.",
+    "verbId": "demander",
+    "correctAnswer": "demande",
+    "correctTense": "present",
+    "choices": ["demande", "demandais", "demanderai", "demanderais"]
+  },
+  {
+    "id": "s022",
+    "sentenceTemplate": "Elle ___ le livre dans sa main.",
+    "verbId": "tenir",
+    "correctAnswer": "tient",
+    "correctTense": "present",
+    "choices": ["tient", "tenait", "tiendra", "tiendrait"]
+  },
+  {
+    "id": "s023",
+    "sentenceTemplate": "Tu ___ à la maison ce week-end.",
+    "verbId": "rester",
+    "correctAnswer": "restes",
+    "correctTense": "present",
+    "choices": ["restes", "restais", "resteras", "resterais"]
+  },
+  {
+    "id": "s024",
+    "sentenceTemplate": "Vous ___ le bruit de la pluie.",
+    "verbId": "entendre",
+    "correctAnswer": "entendez",
+    "correctTense": "present",
+    "choices": ["entendez", "entendiez", "entendrez", "entendriez"]
+  },
+  {
+    "id": "s025",
+    "sentenceTemplate": "Ils ___ la télévision le soir.",
+    "verbId": "regarder",
+    "correctAnswer": "regardent",
+    "correctTense": "present",
+    "choices": ["regardent", "regardaient", "regarderont", "regarderaient"]
+  },
+  {
+    "id": "s026",
+    "sentenceTemplate": "Hier, j'___ un gâteau au chocolat.",
+    "verbId": "faire",
+    "correctAnswer": "ai fait",
+    "correctTense": "passe-compose",
+    "choices": ["ai fait", "faisais", "ferai", "ferais"]
+  },
+  {
+    "id": "s027",
+    "sentenceTemplate": "Tu ___ à l'examen avec succès.",
+    "verbId": "repondre",
+    "correctAnswer": "as répondu",
+    "correctTense": "passe-compose",
+    "choices": ["as répondu", "répondais", "répondras", "répondrais"]
+  },
+  {
+    "id": "s028",
+    "sentenceTemplate": "Elle ___ à Paris l'année dernière.",
+    "verbId": "aller",
+    "correctAnswer": "est allée",
+    "correctTense": "passe-compose",
+    "choices": ["est allée", "allait", "ira", "irait"]
+  },
+  {
+    "id": "s029",
+    "sentenceTemplate": "Nous ___ un film intéressant hier soir.",
+    "verbId": "voir",
+    "correctAnswer": "avons vu",
+    "correctTense": "passe-compose",
+    "choices": ["avons vu", "voyions", "verrons", "verrions"]
+  },
+  {
+    "id": "s030",
+    "sentenceTemplate": "Vous ___ la bonne réponse tout de suite.",
+    "verbId": "trouver",
+    "correctAnswer": "avez trouvé",
+    "correctTense": "passe-compose",
+    "choices": ["avez trouvé", "trouviez", "trouverez", "trouveriez"]
+  },
+  {
+    "id": "s031",
+    "sentenceTemplate": "Ils ___ le train de justesse.",
+    "verbId": "prendre",
+    "correctAnswer": "ont pris",
+    "correctTense": "passe-compose",
+    "choices": ["ont pris", "prenaient", "prendront", "prendraient"]
+  },
+  {
+    "id": "s032",
+    "sentenceTemplate": "J'___ une lettre à ma grand-mère.",
+    "verbId": "ecrire",
+    "correctAnswer": "ai écrit",
+    "correctTense": "passe-compose",
+    "choices": ["ai écrit", "écrivais", "écrirai", "écrirais"]
+  },
+  {
+    "id": "s033",
+    "sentenceTemplate": "Tu ___ ton portefeuille dans la rue.",
+    "verbId": "perdre",
+    "correctAnswer": "as perdu",
+    "correctTense": "passe-compose",
+    "choices": ["as perdu", "perdais", "perdras", "perdrais"]
+  },
+  {
+    "id": "s034",
+    "sentenceTemplate": "Elle ___ un cadeau magnifique à sa mère.",
+    "verbId": "offrir",
+    "correctAnswer": "a offert",
+    "correctTense": "passe-compose",
+    "choices": ["a offert", "offrait", "offrira", "offrirait"]
+  },
+  {
+    "id": "s035",
+    "sentenceTemplate": "Nous ___ tout le livre en une journée.",
+    "verbId": "lire",
+    "correctAnswer": "avons lu",
+    "correctTense": "passe-compose",
+    "choices": ["avons lu", "lisions", "lirons", "lirions"]
+  },
+  {
+    "id": "s036",
+    "sentenceTemplate": "Vous ___ la porte derrière vous.",
+    "verbId": "ouvrir",
+    "correctAnswer": "avez ouvert",
+    "correctTense": "passe-compose",
+    "choices": ["avez ouvert", "ouvriez", "ouvrirez", "ouvririez"]
+  },
+  {
+    "id": "s037",
+    "sentenceTemplate": "Ils ___ trop de vin à la fête.",
+    "verbId": "boire",
+    "correctAnswer": "ont bu",
+    "correctTense": "passe-compose",
+    "choices": ["ont bu", "buvaient", "boiront", "boiraient"]
+  },
+  {
+    "id": "s038",
+    "sentenceTemplate": "J'___ le piano pendant trois ans.",
+    "verbId": "apprendre",
+    "correctAnswer": "ai appris",
+    "correctTense": "passe-compose",
+    "choices": ["ai appris", "apprenais", "apprendrai", "apprendrais"]
+  },
+  {
+    "id": "s039",
+    "sentenceTemplate": "Tu ___ dans l'escalier ce matin.",
+    "verbId": "tomber",
+    "correctAnswer": "es tombé",
+    "correctTense": "passe-compose",
+    "choices": ["es tombé", "tombais", "tomberas", "tomberais"]
+  },
+  {
+    "id": "s040",
+    "sentenceTemplate": "Il ___ médecin après de longues études.",
+    "verbId": "devenir",
+    "correctAnswer": "est devenu",
+    "correctTense": "passe-compose",
+    "choices": ["est devenu", "devenait", "deviendra", "deviendrait"]
+  },
+  {
+    "id": "s041",
+    "sentenceTemplate": "Nous ___ de la maison très tôt.",
+    "verbId": "sortir",
+    "correctAnswer": "sommes sortis",
+    "correctTense": "passe-compose",
+    "choices": ["sommes sortis", "sortions", "sortirons", "sortirions"]
+  },
+  {
+    "id": "s042",
+    "sentenceTemplate": "Elle ___ la course hier matin.",
+    "verbId": "courir",
+    "correctAnswer": "a couru",
+    "correctTense": "passe-compose",
+    "choices": ["a couru", "courait", "courra", "courrait"]
+  },
+  {
+    "id": "s043",
+    "sentenceTemplate": "Vous ___ votre travail à temps.",
+    "verbId": "finir",
+    "correctAnswer": "avez fini",
+    "correctTense": "passe-compose",
+    "choices": ["avez fini", "finissiez", "finirez", "finiriez"]
+  },
+  {
+    "id": "s044",
+    "sentenceTemplate": "Ils ___ une lettre officielle ce matin.",
+    "verbId": "recevoir",
+    "correctAnswer": "ont reçu",
+    "correctTense": "passe-compose",
+    "choices": ["ont reçu", "recevaient", "recevront", "recevraient"]
+  },
+  {
+    "id": "s045",
+    "sentenceTemplate": "J'___ des fleurs pour ma femme.",
+    "verbId": "acheter",
+    "correctAnswer": "ai acheté",
+    "correctTense": "passe-compose",
+    "choices": ["ai acheté", "achetais", "achèterai", "achèterais"]
+  },
+  {
+    "id": "s046",
+    "sentenceTemplate": "Tu ___ la bonne voie finalement.",
+    "verbId": "choisir",
+    "correctAnswer": "as choisi",
+    "correctTense": "passe-compose",
+    "choices": ["as choisi", "choisissais", "choisiras", "choisirais"]
+  },
+  {
+    "id": "s047",
+    "sentenceTemplate": "Elle ___ de vacances dimanche dernier.",
+    "verbId": "revenir",
+    "correctAnswer": "est revenue",
+    "correctTense": "passe-compose",
+    "choices": ["est revenue", "revenait", "reviendra", "reviendrait"]
+  },
+  {
+    "id": "s048",
+    "sentenceTemplate": "Nous ___ un nouveau projet la semaine dernière.",
+    "verbId": "commencer",
+    "correctAnswer": "avons commencé",
+    "correctTense": "passe-compose",
+    "choices": ["avons commencé", "commencions", "commencerons", "commencerions"]
+  },
+  {
+    "id": "s049",
+    "sentenceTemplate": "Il ___ son diplôme avec mention.",
+    "verbId": "obtenir",
+    "correctAnswer": "a obtenu",
+    "correctTense": "passe-compose",
+    "choices": ["a obtenu", "obtenait", "obtiendra", "obtiendrait"]
+  },
+  {
+    "id": "s050",
+    "sentenceTemplate": "Vous ___ le colis par la poste.",
+    "verbId": "envoyer",
+    "correctAnswer": "avez envoyé",
+    "correctTense": "passe-compose",
+    "choices": ["avez envoyé", "envoyiez", "enverrez", "enverriez"]
+  },
+  {
+    "id": "s051",
+    "sentenceTemplate": "Quand j'étais petit, je ___ à l'école à pied.",
+    "verbId": "aller",
+    "correctAnswer": "allais",
+    "correctTense": "imparfait",
+    "choices": ["allais", "vais", "irai", "suis allé"]
+  },
+  {
+    "id": "s052",
+    "sentenceTemplate": "Tu ___ toujours des histoires amusantes.",
+    "verbId": "dire",
+    "correctAnswer": "disais",
+    "correctTense": "imparfait",
+    "choices": ["disais", "dis", "diras", "as dit"]
+  },
+  {
+    "id": "s053",
+    "sentenceTemplate": "Elle ___ dans une grande maison près de la mer.",
+    "verbId": "vivre",
+    "correctAnswer": "vivait",
+    "correctTense": "imparfait",
+    "choices": ["vivait", "vit", "vivra", "a vécu"]
+  },
+  {
+    "id": "s054",
+    "sentenceTemplate": "Nous ___ souvent au parc le dimanche.",
+    "verbId": "aller",
+    "correctAnswer": "allions",
+    "correctTense": "imparfait",
+    "choices": ["allions", "allons", "irons", "sommes allés"]
+  },
+  {
+    "id": "s055",
+    "sentenceTemplate": "Vous ___ beaucoup de sport à cette époque.",
+    "verbId": "faire",
+    "correctAnswer": "faisiez",
+    "correctTense": "imparfait",
+    "choices": ["faisiez", "faites", "ferez", "avez fait"]
+  },
+  {
+    "id": "s056",
+    "sentenceTemplate": "Ils ___ toujours en retard au cours.",
+    "verbId": "etre",
+    "correctAnswer": "étaient",
+    "correctTense": "imparfait",
+    "choices": ["étaient", "sont", "seront", "ont été"]
+  },
+  {
+    "id": "s057",
+    "sentenceTemplate": "Je ___ un chien quand j'étais enfant.",
+    "verbId": "avoir",
+    "correctAnswer": "avais",
+    "correctTense": "imparfait",
+    "choices": ["avais", "ai", "aurai", "ai eu"]
+  },
+  {
+    "id": "s058",
+    "sentenceTemplate": "Tu ___ de la guitare tous les soirs.",
+    "verbId": "jouer",
+    "correctAnswer": "jouais",
+    "correctTense": "imparfait",
+    "choices": ["jouais", "joues", "joueras", "as joué"]
+  },
+  {
+    "id": "s059",
+    "sentenceTemplate": "Elle ___ les étoiles par la fenêtre.",
+    "verbId": "regarder",
+    "correctAnswer": "regardait",
+    "correctTense": "imparfait",
+    "choices": ["regardait", "regarde", "regardera", "a regardé"]
+  },
+  {
+    "id": "s060",
+    "sentenceTemplate": "Nous ___ nos grands-parents chaque été.",
+    "verbId": "voir",
+    "correctAnswer": "voyions",
+    "correctTense": "imparfait",
+    "choices": ["voyions", "voyons", "verrons", "avons vu"]
+  },
+  {
+    "id": "s061",
+    "sentenceTemplate": "Vous ___ très bien cette chanson.",
+    "verbId": "connaitre",
+    "correctAnswer": "connaissiez",
+    "correctTense": "imparfait",
+    "choices": ["connaissiez", "connaissez", "connaîtrez", "avez connu"]
+  },
+  {
+    "id": "s062",
+    "sentenceTemplate": "Ils ___ le bus tous les matins.",
+    "verbId": "attendre",
+    "correctAnswer": "attendaient",
+    "correctTense": "imparfait",
+    "choices": ["attendaient", "attendent", "attendront", "ont attendu"]
+  },
+  {
+    "id": "s063",
+    "sentenceTemplate": "Je ___ des croissants au petit-déjeuner.",
+    "verbId": "manger",
+    "correctAnswer": "mangeais",
+    "correctTense": "imparfait",
+    "choices": ["mangeais", "mange", "mangerai", "ai mangé"]
+  },
+  {
+    "id": "s064",
+    "sentenceTemplate": "Tu ___ toujours très tard le week-end.",
+    "verbId": "dormir",
+    "correctAnswer": "dormais",
+    "correctTense": "imparfait",
+    "choices": ["dormais", "dors", "dormiras", "as dormi"]
+  },
+  {
+    "id": "s065",
+    "sentenceTemplate": "Elle ___ que tout irait bien.",
+    "verbId": "penser",
+    "correctAnswer": "pensait",
+    "correctTense": "imparfait",
+    "choices": ["pensait", "pense", "pensera", "a pensé"]
+  },
+  {
+    "id": "s066",
+    "sentenceTemplate": "Nous ___ le bonheur dans les petites choses.",
+    "verbId": "chercher",
+    "correctAnswer": "cherchions",
+    "correctTense": "imparfait",
+    "choices": ["cherchions", "cherchons", "chercherons", "avons cherché"]
+  },
+  {
+    "id": "s067",
+    "sentenceTemplate": "Vous ___ un uniforme à l'école.",
+    "verbId": "porter",
+    "correctAnswer": "portiez",
+    "correctTense": "imparfait",
+    "choices": ["portiez", "portez", "porterez", "avez porté"]
+  },
+  {
+    "id": "s068",
+    "sentenceTemplate": "Ils ___ très bien le problème.",
+    "verbId": "comprendre",
+    "correctAnswer": "comprenaient",
+    "correctTense": "imparfait",
+    "choices": ["comprenaient", "comprennent", "comprendront", "ont compris"]
+  },
+  {
+    "id": "s069",
+    "sentenceTemplate": "Je ___ les clients avec le sourire.",
+    "verbId": "servir",
+    "correctAnswer": "servais",
+    "correctTense": "imparfait",
+    "choices": ["servais", "sers", "servirai", "ai servi"]
+  },
+  {
+    "id": "s070",
+    "sentenceTemplate": "Tu ___ beaucoup de livres à cette époque.",
+    "verbId": "lire",
+    "correctAnswer": "lisais",
+    "correctTense": "imparfait",
+    "choices": ["lisais", "lis", "liras", "as lu"]
+  },
+  {
+    "id": "s071",
+    "sentenceTemplate": "Elle ___ toujours très vite.",
+    "verbId": "marcher",
+    "correctAnswer": "marchait",
+    "correctTense": "imparfait",
+    "choices": ["marchait", "marche", "marchera", "a marché"]
+  },
+  {
+    "id": "s072",
+    "sentenceTemplate": "Nous ___ du lait chaud avant de dormir.",
+    "verbId": "boire",
+    "correctAnswer": "buvions",
+    "correctTense": "imparfait",
+    "choices": ["buvions", "buvons", "boirons", "avons bu"]
+  },
+  {
+    "id": "s073",
+    "sentenceTemplate": "Vous ___ souvent des promenades en forêt.",
+    "verbId": "faire",
+    "correctAnswer": "faisiez",
+    "correctTense": "imparfait",
+    "choices": ["faisiez", "faites", "ferez", "avez fait"]
+  },
+  {
+    "id": "s074",
+    "sentenceTemplate": "Ils ___ partir avant la nuit.",
+    "verbId": "vouloir",
+    "correctAnswer": "voulaient",
+    "correctTense": "imparfait",
+    "choices": ["voulaient", "veulent", "voudront", "ont voulu"]
+  },
+  {
+    "id": "s075",
+    "sentenceTemplate": "Je ___ un bon salaire dans cette entreprise.",
+    "verbId": "recevoir",
+    "correctAnswer": "recevais",
+    "correctTense": "imparfait",
+    "choices": ["recevais", "reçois", "recevrai", "ai reçu"]
+  },
+  {
+    "id": "s076",
+    "sentenceTemplate": "Demain, je ___ en France pour les vacances.",
+    "verbId": "partir",
+    "correctAnswer": "partirai",
+    "correctTense": "futur-simple",
+    "choices": ["partirai", "pars", "partais", "partirais"]
+  },
+  {
+    "id": "s077",
+    "sentenceTemplate": "Tu ___ la réponse bientôt.",
+    "verbId": "savoir",
+    "correctAnswer": "sauras",
+    "correctTense": "futur-simple",
+    "choices": ["sauras", "sais", "savais", "saurais"]
+  },
+  {
+    "id": "s078",
+    "sentenceTemplate": "Elle ___ les escaliers très rapidement demain.",
+    "verbId": "monter",
+    "correctAnswer": "montera",
+    "correctTense": "futur-simple",
+    "choices": ["montera", "monte", "montait", "monterait"]
+  },
+  {
+    "id": "s079",
+    "sentenceTemplate": "Nous ___ les résultats la semaine prochaine.",
+    "verbId": "voir",
+    "correctAnswer": "verrons",
+    "correctTense": "futur-simple",
+    "choices": ["verrons", "voyons", "voyions", "verrions"]
+  },
+  {
+    "id": "s080",
+    "sentenceTemplate": "Vous ___ un nouveau travail l'année prochaine.",
+    "verbId": "chercher",
+    "correctAnswer": "chercherez",
+    "correctTense": "futur-simple",
+    "choices": ["chercherez", "cherchez", "cherchiez", "chercheriez"]
+  },
+  {
+    "id": "s081",
+    "sentenceTemplate": "Ils ___ nous rendre visite en juillet.",
+    "verbId": "venir",
+    "correctAnswer": "viendront",
+    "correctTense": "futur-simple",
+    "choices": ["viendront", "viennent", "venaient", "viendraient"]
+  },
+  {
+    "id": "s082",
+    "sentenceTemplate": "Je ___ ce livre pendant les vacances.",
+    "verbId": "lire",
+    "correctAnswer": "lirai",
+    "correctTense": "futur-simple",
+    "choices": ["lirai", "lis", "lisais", "lirais"]
+  },
+  {
+    "id": "s083",
+    "sentenceTemplate": "Tu ___ tes études l'an prochain.",
+    "verbId": "finir",
+    "correctAnswer": "finiras",
+    "correctTense": "futur-simple",
+    "choices": ["finiras", "finis", "finissais", "finirais"]
+  },
+  {
+    "id": "s084",
+    "sentenceTemplate": "Elle ___ le dîner pour tout le monde.",
+    "verbId": "faire",
+    "correctAnswer": "fera",
+    "correctTense": "futur-simple",
+    "choices": ["fera", "fait", "faisait", "ferait"]
+  },
+  {
+    "id": "s085",
+    "sentenceTemplate": "Nous ___ une maison dans le sud.",
+    "verbId": "acheter",
+    "correctAnswer": "achèterons",
+    "correctTense": "futur-simple",
+    "choices": ["achèterons", "achetons", "achetions", "achèterions"]
+  },
+  {
+    "id": "s086",
+    "sentenceTemplate": "Vous ___ à cette question plus tard.",
+    "verbId": "repondre",
+    "correctAnswer": "répondrez",
+    "correctTense": "futur-simple",
+    "choices": ["répondrez", "répondez", "répondiez", "répondriez"]
+  },
+  {
+    "id": "s087",
+    "sentenceTemplate": "Ils ___ la vérité un jour.",
+    "verbId": "dire",
+    "correctAnswer": "diront",
+    "correctTense": "futur-simple",
+    "choices": ["diront", "disent", "disaient", "diraient"]
+  },
+  {
+    "id": "s088",
+    "sentenceTemplate": "Je ___ te rejoindre après le travail.",
+    "verbId": "pouvoir",
+    "correctAnswer": "pourrai",
+    "correctTense": "futur-simple",
+    "choices": ["pourrai", "peux", "pouvais", "pourrais"]
+  },
+  {
+    "id": "s089",
+    "sentenceTemplate": "Tu ___ cette lettre demain matin.",
+    "verbId": "ecrire",
+    "correctAnswer": "écriras",
+    "correctTense": "futur-simple",
+    "choices": ["écriras", "écris", "écrivais", "écrirais"]
+  },
+  {
+    "id": "s090",
+    "sentenceTemplate": "Elle ___ la voiture pour le voyage.",
+    "verbId": "conduire",
+    "correctAnswer": "conduira",
+    "correctTense": "futur-simple",
+    "choices": ["conduira", "conduit", "conduisait", "conduirait"]
+  },
+  {
+    "id": "s091",
+    "sentenceTemplate": "Nous ___ le formulaire en ligne.",
+    "verbId": "remplir",
+    "correctAnswer": "remplirons",
+    "correctTense": "futur-simple",
+    "choices": ["remplirons", "remplissons", "remplissions", "remplirions"]
+  },
+  {
+    "id": "s092",
+    "sentenceTemplate": "Vous ___ très bien danser après ces cours.",
+    "verbId": "savoir",
+    "correctAnswer": "saurez",
+    "correctTense": "futur-simple",
+    "choices": ["saurez", "savez", "saviez", "sauriez"]
+  },
+  {
+    "id": "s093",
+    "sentenceTemplate": "Ils ___ leurs habitudes avec le temps.",
+    "verbId": "changer",
+    "correctAnswer": "changeront",
+    "correctTense": "futur-simple",
+    "choices": ["changeront", "changent", "changeaient", "changeraient"]
+  },
+  {
+    "id": "s094",
+    "sentenceTemplate": "Je ___ la facture par carte bancaire.",
+    "verbId": "payer",
+    "correctAnswer": "paierai",
+    "correctTense": "futur-simple",
+    "choices": ["paierai", "paie", "payais", "paierais"]
+  },
+  {
+    "id": "s095",
+    "sentenceTemplate": "Tu ___ ce secret pour toujours.",
+    "verbId": "garder",
+    "correctAnswer": "garderas",
+    "correctTense": "futur-simple",
+    "choices": ["garderas", "gardes", "gardais", "garderais"]
+  },
+  {
+    "id": "s096",
+    "sentenceTemplate": "Il ___ beau demain selon la météo.",
+    "verbId": "faire",
+    "correctAnswer": "fera",
+    "correctTense": "futur-simple",
+    "choices": ["fera", "fait", "faisait", "ferait"]
+  },
+  {
+    "id": "s097",
+    "sentenceTemplate": "Nous ___ en avance à la gare.",
+    "verbId": "arriver",
+    "correctAnswer": "arriverons",
+    "correctTense": "futur-simple",
+    "choices": ["arriverons", "arrivons", "arrivions", "arriverions"]
+  },
+  {
+    "id": "s098",
+    "sentenceTemplate": "Vous ___ le chemin facilement.",
+    "verbId": "trouver",
+    "correctAnswer": "trouverez",
+    "correctTense": "futur-simple",
+    "choices": ["trouverez", "trouvez", "trouviez", "trouveriez"]
+  },
+  {
+    "id": "s099",
+    "sentenceTemplate": "Ils ___ leurs valises ce soir.",
+    "verbId": "faire",
+    "correctAnswer": "feront",
+    "correctTense": "futur-simple",
+    "choices": ["feront", "font", "faisaient", "feraient"]
+  },
+  {
+    "id": "s100",
+    "sentenceTemplate": "Elle ___ de fumer le mois prochain.",
+    "verbId": "arreter",
+    "correctAnswer": "arrêtera",
+    "correctTense": "futur-simple",
+    "choices": ["arrêtera", "arrête", "arrêtait", "arrêterait"]
+  },
+  {
+    "id": "s101",
+    "sentenceTemplate": "Si j'avais le temps, je ___ plus souvent à la bibliothèque.",
+    "verbId": "aller",
+    "correctAnswer": "irais",
+    "correctTense": "conditionnel",
+    "choices": ["irais", "vais", "allais", "irai"]
+  },
+  {
+    "id": "s102",
+    "sentenceTemplate": "Tu ___ venir avec nous si tu voulais.",
+    "verbId": "pouvoir",
+    "correctAnswer": "pourrais",
+    "correctTense": "conditionnel",
+    "choices": ["pourrais", "peux", "pouvais", "pourras"]
+  },
+  {
+    "id": "s103",
+    "sentenceTemplate": "Elle ___ ravie de vous rencontrer.",
+    "verbId": "etre",
+    "correctAnswer": "serait",
+    "correctTense": "conditionnel",
+    "choices": ["serait", "est", "était", "sera"]
+  },
+  {
+    "id": "s104",
+    "sentenceTemplate": "Nous ___ vous aider avec plaisir.",
+    "verbId": "vouloir",
+    "correctAnswer": "voudrions",
+    "correctTense": "conditionnel",
+    "choices": ["voudrions", "voulons", "voulions", "voudrons"]
+  },
+  {
+    "id": "s105",
+    "sentenceTemplate": "Vous ___ prendre un rendez-vous avant.",
+    "verbId": "devoir",
+    "correctAnswer": "devriez",
+    "correctTense": "conditionnel",
+    "choices": ["devriez", "devez", "deviez", "devrez"]
+  },
+  {
+    "id": "s106",
+    "sentenceTemplate": "Ils ___ partir en vacances s'ils avaient l'argent.",
+    "verbId": "aimer",
+    "correctAnswer": "aimeraient",
+    "correctTense": "conditionnel",
+    "choices": ["aimeraient", "aiment", "aimaient", "aimeront"]
+  },
+  {
+    "id": "s107",
+    "sentenceTemplate": "Je ___ un restaurant italien pour ce soir.",
+    "verbId": "preferer",
+    "correctAnswer": "préférerais",
+    "correctTense": "conditionnel",
+    "choices": ["préférerais", "préfère", "préférais", "préférerai"]
+  },
+  {
+    "id": "s108",
+    "sentenceTemplate": "Tu ___ la porte si tu avais la clé.",
+    "verbId": "ouvrir",
+    "correctAnswer": "ouvrirais",
+    "correctTense": "conditionnel",
+    "choices": ["ouvrirais", "ouvres", "ouvrais", "ouvriras"]
+  },
+  {
+    "id": "s109",
+    "sentenceTemplate": "Elle ___ son ami si elle le voyait.",
+    "verbId": "appeler",
+    "correctAnswer": "appellerait",
+    "correctTense": "conditionnel",
+    "choices": ["appellerait", "appelle", "appelait", "appellera"]
+  },
+  {
+    "id": "s110",
+    "sentenceTemplate": "Nous ___ une grande fête pour son anniversaire.",
+    "verbId": "faire",
+    "correctAnswer": "ferions",
+    "correctTense": "conditionnel",
+    "choices": ["ferions", "faisons", "faisions", "ferons"]
+  },
+  {
+    "id": "s111",
+    "sentenceTemplate": "Vous ___ bien de vous reposer un peu.",
+    "verbId": "faire",
+    "correctAnswer": "feriez",
+    "correctTense": "conditionnel",
+    "choices": ["feriez", "faites", "faisiez", "ferez"]
+  },
+  {
+    "id": "s112",
+    "sentenceTemplate": "Ils ___ cette offre sans hésiter.",
+    "verbId": "accepter",
+    "correctAnswer": "accepteraient",
+    "correctTense": "conditionnel",
+    "choices": ["accepteraient", "acceptent", "acceptaient", "accepteront"]
+  },
+  {
+    "id": "s113",
+    "sentenceTemplate": "Je ___ au bureau si j'avais une voiture.",
+    "verbId": "aller",
+    "correctAnswer": "irais",
+    "correctTense": "conditionnel",
+    "choices": ["irais", "vais", "allais", "irai"]
+  },
+  {
+    "id": "s114",
+    "sentenceTemplate": "Tu ___ mieux avec des lunettes.",
+    "verbId": "voir",
+    "correctAnswer": "verrais",
+    "correctTense": "conditionnel",
+    "choices": ["verrais", "vois", "voyais", "verras"]
+  },
+  {
+    "id": "s115",
+    "sentenceTemplate": "Elle ___ un livre si elle avait le talent.",
+    "verbId": "ecrire",
+    "correctAnswer": "écrirait",
+    "correctTense": "conditionnel",
+    "choices": ["écrirait", "écrit", "écrivait", "écrira"]
+  },
+  {
+    "id": "s116",
+    "sentenceTemplate": "Nous ___ au tennis s'il ne pleuvait pas.",
+    "verbId": "jouer",
+    "correctAnswer": "jouerions",
+    "correctTense": "conditionnel",
+    "choices": ["jouerions", "jouons", "jouions", "jouerons"]
+  },
+  {
+    "id": "s117",
+    "sentenceTemplate": "Vous ___ mieux la situation si vous étiez là.",
+    "verbId": "comprendre",
+    "correctAnswer": "comprendriez",
+    "correctTense": "conditionnel",
+    "choices": ["comprendriez", "comprenez", "compreniez", "comprendrez"]
+  },
+  {
+    "id": "s118",
+    "sentenceTemplate": "Ils ___ plus vite avec de l'entraînement.",
+    "verbId": "courir",
+    "correctAnswer": "courraient",
+    "correctTense": "conditionnel",
+    "choices": ["courraient", "courent", "couraient", "courront"]
+  },
+  {
+    "id": "s119",
+    "sentenceTemplate": "Je ___ tout pour voyager dans l'espace.",
+    "verbId": "donner",
+    "correctAnswer": "donnerais",
+    "correctTense": "conditionnel",
+    "choices": ["donnerais", "donne", "donnais", "donnerai"]
+  },
+  {
+    "id": "s120",
+    "sentenceTemplate": "Tu ___ ce plat si tu le goûtais.",
+    "verbId": "aimer",
+    "correctAnswer": "aimerais",
+    "correctTense": "conditionnel",
+    "choices": ["aimerais", "aimes", "aimais", "aimeras"]
+  },
+  {
+    "id": "s121",
+    "sentenceTemplate": "Elle ___ du thé si vous lui en proposiez.",
+    "verbId": "prendre",
+    "correctAnswer": "prendrait",
+    "correctTense": "conditionnel",
+    "choices": ["prendrait", "prend", "prenait", "prendra"]
+  },
+  {
+    "id": "s122",
+    "sentenceTemplate": "Nous ___ la situation plus clairement.",
+    "verbId": "expliquer",
+    "correctAnswer": "expliquerions",
+    "correctTense": "conditionnel",
+    "choices": ["expliquerions", "expliquons", "expliquions", "expliquerons"]
+  },
+  {
+    "id": "s123",
+    "sentenceTemplate": "Vous ___ une solution si vous y réfléchissiez.",
+    "verbId": "trouver",
+    "correctAnswer": "trouveriez",
+    "correctTense": "conditionnel",
+    "choices": ["trouveriez", "trouvez", "trouviez", "trouverez"]
+  },
+  {
+    "id": "s124",
+    "sentenceTemplate": "Ils ___ un nouveau produit s'ils avaient le budget.",
+    "verbId": "creer",
+    "correctAnswer": "créeraient",
+    "correctTense": "conditionnel",
+    "choices": ["créeraient", "créent", "créaient", "créeront"]
+  },
+  {
+    "id": "s125",
+    "sentenceTemplate": "Il ___ continuer ses études s'il pouvait.",
+    "verbId": "vouloir",
+    "correctAnswer": "voudrait",
+    "correctTense": "conditionnel",
+    "choices": ["voudrait", "veut", "voulait", "voudra"]
+  },
+  {
+    "id": "s126",
+    "sentenceTemplate": "Il faut que je ___ à l'heure.",
+    "verbId": "etre",
+    "correctAnswer": "sois",
+    "correctTense": "subjonctif",
+    "choices": ["sois", "suis", "étais", "serai"]
+  },
+  {
+    "id": "s127",
+    "sentenceTemplate": "Je veux que tu ___ la vérité.",
+    "verbId": "dire",
+    "correctAnswer": "dises",
+    "correctTense": "subjonctif",
+    "choices": ["dises", "dis", "disais", "diras"]
+  },
+  {
+    "id": "s128",
+    "sentenceTemplate": "Il est important qu'elle ___ ses devoirs.",
+    "verbId": "faire",
+    "correctAnswer": "fasse",
+    "correctTense": "subjonctif",
+    "choices": ["fasse", "fait", "faisait", "fera"]
+  },
+  {
+    "id": "s129",
+    "sentenceTemplate": "Je doute que nous ___ le temps.",
+    "verbId": "avoir",
+    "correctAnswer": "ayons",
+    "correctTense": "subjonctif",
+    "choices": ["ayons", "avons", "avions", "aurons"]
+  },
+  {
+    "id": "s130",
+    "sentenceTemplate": "Il faut que vous ___ avant midi.",
+    "verbId": "partir",
+    "correctAnswer": "partiez",
+    "correctTense": "subjonctif",
+    "choices": ["partiez", "partez", "partiriez", "partirez"]
+  },
+  {
+    "id": "s131",
+    "sentenceTemplate": "Je souhaite qu'ils ___ heureux.",
+    "verbId": "etre",
+    "correctAnswer": "soient",
+    "correctTense": "subjonctif",
+    "choices": ["soient", "sont", "étaient", "seront"]
+  },
+  {
+    "id": "s132",
+    "sentenceTemplate": "Il est nécessaire que je ___ ce contrat.",
+    "verbId": "lire",
+    "correctAnswer": "lise",
+    "correctTense": "subjonctif",
+    "choices": ["lise", "lis", "lisais", "lirai"]
+  },
+  {
+    "id": "s133",
+    "sentenceTemplate": "Je ne crois pas que tu ___ raison.",
+    "verbId": "avoir",
+    "correctAnswer": "aies",
+    "correctTense": "subjonctif",
+    "choices": ["aies", "as", "avais", "auras"]
+  },
+  {
+    "id": "s134",
+    "sentenceTemplate": "Il est possible qu'elle ___ en retard.",
+    "verbId": "venir",
+    "correctAnswer": "vienne",
+    "correctTense": "subjonctif",
+    "choices": ["vienne", "vient", "venait", "viendra"]
+  },
+  {
+    "id": "s135",
+    "sentenceTemplate": "Je veux que nous ___ ensemble.",
+    "verbId": "travailler",
+    "correctAnswer": "travaillions",
+    "correctTense": "subjonctif",
+    "choices": ["travaillions", "travaillons", "travaillerions", "travaillerons"]
+  },
+  {
+    "id": "s136",
+    "sentenceTemplate": "Il faut que vous ___ cette leçon par cœur.",
+    "verbId": "apprendre",
+    "correctAnswer": "appreniez",
+    "correctTense": "subjonctif",
+    "choices": ["appreniez", "apprenez", "apprendriez", "apprendrez"]
+  },
+  {
+    "id": "s137",
+    "sentenceTemplate": "Je regrette qu'ils ___ si tôt.",
+    "verbId": "partir",
+    "correctAnswer": "partent",
+    "correctTense": "subjonctif",
+    "choices": ["partent", "partaient", "partiront", "partiraient"]
+  },
+  {
+    "id": "s138",
+    "sentenceTemplate": "Il est essentiel que je ___ bien ce problème.",
+    "verbId": "comprendre",
+    "correctAnswer": "comprenne",
+    "correctTense": "subjonctif",
+    "choices": ["comprenne", "comprends", "comprenais", "comprendrai"]
+  },
+  {
+    "id": "s139",
+    "sentenceTemplate": "Elle veut que tu ___ à sa fête.",
+    "verbId": "aller",
+    "correctAnswer": "ailles",
+    "correctTense": "subjonctif",
+    "choices": ["ailles", "vas", "allais", "iras"]
+  },
+  {
+    "id": "s140",
+    "sentenceTemplate": "Il est dommage qu'elle ___ malade.",
+    "verbId": "etre",
+    "correctAnswer": "soit",
+    "correctTense": "subjonctif",
+    "choices": ["soit", "est", "était", "sera"]
+  },
+  {
+    "id": "s141",
+    "sentenceTemplate": "Je préfère que nous ___ la décision ensemble.",
+    "verbId": "prendre",
+    "correctAnswer": "prenions",
+    "correctTense": "subjonctif",
+    "choices": ["prenions", "prenons", "prendrions", "prendrons"]
+  },
+  {
+    "id": "s142",
+    "sentenceTemplate": "Il est temps que vous ___ la vérité.",
+    "verbId": "savoir",
+    "correctAnswer": "sachiez",
+    "correctTense": "subjonctif",
+    "choices": ["sachiez", "savez", "saviez", "saurez"]
+  },
+  {
+    "id": "s143",
+    "sentenceTemplate": "J'ai peur qu'il ___ son train.",
+    "verbId": "perdre",
+    "correctAnswer": "perde",
+    "correctTense": "subjonctif",
+    "choices": ["perde", "perd", "perdait", "perdra"]
+  },
+  {
+    "id": "s144",
+    "sentenceTemplate": "Il faut que je ___ une réponse rapidement.",
+    "verbId": "donner",
+    "correctAnswer": "donne",
+    "correctTense": "subjonctif",
+    "choices": ["donne", "donnais", "donnerai", "donnerais"]
+  },
+  {
+    "id": "s145",
+    "sentenceTemplate": "Je souhaite que tu ___ le bon choix.",
+    "verbId": "faire",
+    "correctAnswer": "fasses",
+    "correctTense": "subjonctif",
+    "choices": ["fasses", "fais", "faisais", "feras"]
+  },
+  {
+    "id": "s146",
+    "sentenceTemplate": "Il est rare qu'elle ___ en colère.",
+    "verbId": "etre",
+    "correctAnswer": "soit",
+    "correctTense": "subjonctif",
+    "choices": ["soit", "est", "était", "serait"]
+  },
+  {
+    "id": "s147",
+    "sentenceTemplate": "Je ne pense pas qu'ils ___ la réponse.",
+    "verbId": "connaitre",
+    "correctAnswer": "connaissent",
+    "correctTense": "subjonctif",
+    "choices": ["connaissent", "connaissaient", "connaîtront", "connaîtraient"]
+  },
+  {
+    "id": "s148",
+    "sentenceTemplate": "Il est urgent que nous ___ immédiatement.",
+    "verbId": "agir",
+    "correctAnswer": "agissions",
+    "correctTense": "subjonctif",
+    "choices": ["agissions", "agissons", "agirions", "agirons"]
+  },
+  {
+    "id": "s149",
+    "sentenceTemplate": "Je veux que vous ___ ce document attentivement.",
+    "verbId": "lire",
+    "correctAnswer": "lisiez",
+    "correctTense": "subjonctif",
+    "choices": ["lisiez", "lisez", "liriez", "lirez"]
+  },
+  {
+    "id": "s150",
+    "sentenceTemplate": "Il faut qu'elle ___ ses excuses.",
+    "verbId": "presenter",
+    "correctAnswer": "présente",
+    "correctTense": "subjonctif",
+    "choices": ["présente", "présentait", "présentera", "présenterait"]
+  },
+  {
+    "id": "s151",
+    "sentenceTemplate": "___ la porte, s'il te plaît !",
+    "verbId": "ouvrir",
+    "correctAnswer": "Ouvre",
+    "correctTense": "imperatif",
+    "choices": ["Ouvre", "Ouvres", "Ouvrez", "Ouvrons"]
+  },
+  {
+    "id": "s152",
+    "sentenceTemplate": "___ vos livres à la page 10 !",
+    "verbId": "ouvrir",
+    "correctAnswer": "Ouvrez",
+    "correctTense": "imperatif",
+    "choices": ["Ouvrez", "Ouvre", "Ouvrons", "Ouvrais"]
+  },
+  {
+    "id": "s153",
+    "sentenceTemplate": "___ -moi ce que tu penses.",
+    "verbId": "dire",
+    "correctAnswer": "Dis",
+    "correctTense": "imperatif",
+    "choices": ["Dis", "Dit", "Dites", "Disons"]
+  },
+  {
+    "id": "s154",
+    "sentenceTemplate": "___ sages, les enfants !",
+    "verbId": "etre",
+    "correctAnswer": "Soyez",
+    "correctTense": "imperatif",
+    "choices": ["Soyez", "Sois", "Soyons", "Êtes"]
+  },
+  {
+    "id": "s155",
+    "sentenceTemplate": "___ tes légumes avant de sortir !",
+    "verbId": "manger",
+    "correctAnswer": "Mange",
+    "correctTense": "imperatif",
+    "choices": ["Mange", "Manges", "Mangez", "Mangeons"]
+  },
+  {
+    "id": "s156",
+    "sentenceTemplate": "___ attention en traversant la rue !",
+    "verbId": "faire",
+    "correctAnswer": "Fais",
+    "correctTense": "imperatif",
+    "choices": ["Fais", "Fait", "Faites", "Faisons"]
+  },
+  {
+    "id": "s157",
+    "sentenceTemplate": "___ ensemble pour trouver une solution !",
+    "verbId": "travailler",
+    "correctAnswer": "Travaillons",
+    "correctTense": "imperatif",
+    "choices": ["Travaillons", "Travaille", "Travaillez", "Travaillais"]
+  },
+  {
+    "id": "s158",
+    "sentenceTemplate": "___ -vous, le spectacle va commencer !",
+    "verbId": "arreter",
+    "correctAnswer": "Arrêtez",
+    "correctTense": "imperatif",
+    "choices": ["Arrêtez", "Arrête", "Arrêtons", "Arrêtais"]
+  },
+  {
+    "id": "s159",
+    "sentenceTemplate": "___ ce livre, il est passionnant !",
+    "verbId": "lire",
+    "correctAnswer": "Lis",
+    "correctTense": "imperatif",
+    "choices": ["Lis", "Lit", "Lisez", "Lisons"]
+  },
+  {
+    "id": "s160",
+    "sentenceTemplate": "___ le temps de réfléchir avant de répondre.",
+    "verbId": "prendre",
+    "correctAnswer": "Prends",
+    "correctTense": "imperatif",
+    "choices": ["Prends", "Prend", "Prenez", "Prenons"]
+  },
+  {
+    "id": "s161",
+    "sentenceTemplate": "___ vos places, le concert commence !",
+    "verbId": "prendre",
+    "correctAnswer": "Prenez",
+    "correctTense": "imperatif",
+    "choices": ["Prenez", "Prends", "Prenons", "Preniez"]
+  },
+  {
+    "id": "s162",
+    "sentenceTemplate": "___ -moi la réponse dès que possible.",
+    "verbId": "donner",
+    "correctAnswer": "Donne",
+    "correctTense": "imperatif",
+    "choices": ["Donne", "Donnes", "Donnez", "Donnons"]
+  },
+  {
+    "id": "s163",
+    "sentenceTemplate": "___ le courage de continuer !",
+    "verbId": "avoir",
+    "correctAnswer": "Ayez",
+    "correctTense": "imperatif",
+    "choices": ["Ayez", "Aie", "Ayons", "Avez"]
+  },
+  {
+    "id": "s164",
+    "sentenceTemplate": "___ vite, nous sommes en retard !",
+    "verbId": "venir",
+    "correctAnswer": "Viens",
+    "correctTense": "imperatif",
+    "choices": ["Viens", "Vient", "Venez", "Venons"]
+  },
+  {
+    "id": "s165",
+    "sentenceTemplate": "___ par ici, je vais vous montrer.",
+    "verbId": "suivre",
+    "correctAnswer": "Suivez",
+    "correctTense": "imperatif",
+    "choices": ["Suivez", "Suis", "Suivons", "Suiviez"]
+  },
+  {
+    "id": "s166",
+    "sentenceTemplate": "___ le bon moment pour parler.",
+    "verbId": "choisir",
+    "correctAnswer": "Choisis",
+    "correctTense": "imperatif",
+    "choices": ["Choisis", "Choisit", "Choisissez", "Choisissons"]
+  },
+  {
+    "id": "s167",
+    "sentenceTemplate": "___ ces papiers à la poubelle !",
+    "verbId": "jeter",
+    "correctAnswer": "Jette",
+    "correctTense": "imperatif",
+    "choices": ["Jette", "Jettes", "Jetez", "Jetons"]
+  },
+  {
+    "id": "s168",
+    "sentenceTemplate": "___ poliment aux invités.",
+    "verbId": "parler",
+    "correctAnswer": "Parle",
+    "correctTense": "imperatif",
+    "choices": ["Parle", "Parles", "Parlez", "Parlons"]
+  },
+  {
+    "id": "s169",
+    "sentenceTemplate": "___ votre nom sur la feuille.",
+    "verbId": "ecrire",
+    "correctAnswer": "Écrivez",
+    "correctTense": "imperatif",
+    "choices": ["Écrivez", "Écris", "Écrivons", "Écriviez"]
+  },
+  {
+    "id": "s170",
+    "sentenceTemplate": "___ -moi ce tableau, il est magnifique !",
+    "verbId": "montrer",
+    "correctAnswer": "Montre",
+    "correctTense": "imperatif",
+    "choices": ["Montre", "Montres", "Montrez", "Montrons"]
+  },
+  {
+    "id": "s171",
+    "sentenceTemplate": "___ la main si vous avez une question.",
+    "verbId": "lever",
+    "correctAnswer": "Levez",
+    "correctTense": "imperatif",
+    "choices": ["Levez", "Lève", "Levons", "Leviez"]
+  },
+  {
+    "id": "s172",
+    "sentenceTemplate": "___ courageux, tout ira bien !",
+    "verbId": "etre",
+    "correctAnswer": "Sois",
+    "correctTense": "imperatif",
+    "choices": ["Sois", "Es", "Soyez", "Soyons"]
+  },
+  {
+    "id": "s173",
+    "sentenceTemplate": "___ de nouvelles idées pour le projet.",
+    "verbId": "proposer",
+    "correctAnswer": "Proposez",
+    "correctTense": "imperatif",
+    "choices": ["Proposez", "Propose", "Proposons", "Proposiez"]
+  },
+  {
+    "id": "s174",
+    "sentenceTemplate": "___ cette recette, elle est délicieuse !",
+    "verbId": "essayer",
+    "correctAnswer": "Essaie",
+    "correctTense": "imperatif",
+    "choices": ["Essaie", "Essaies", "Essayez", "Essayons"]
+  },
+  {
+    "id": "s175",
+    "sentenceTemplate": "___ d'ici tout de suite !",
+    "verbId": "sortir",
+    "correctAnswer": "Sors",
+    "correctTense": "imperatif",
+    "choices": ["Sors", "Sort", "Sortez", "Sortons"]
+  },
+  {
+    "id": "s176",
+    "sentenceTemplate": "Quand j'étais jeune, je ___ tous les jours à la rivière.",
+    "verbId": "aller",
+    "correctAnswer": "allais",
+    "correctTense": "imparfait",
+    "choices": ["allais", "suis allé", "irai", "irais"]
+  },
+  {
+    "id": "s177",
+    "sentenceTemplate": "Il ___ du pain quand il a vu l'accident.",
+    "verbId": "acheter",
+    "correctAnswer": "achetait",
+    "correctTense": "imparfait",
+    "choices": ["achetait", "a acheté", "achètera", "achèterait"]
+  },
+  {
+    "id": "s178",
+    "sentenceTemplate": "Autrefois, nous ___ dans un petit village.",
+    "verbId": "vivre",
+    "correctAnswer": "vivions",
+    "correctTense": "imparfait",
+    "choices": ["vivions", "avons vécu", "vivrons", "vivrions"]
+  },
+  {
+    "id": "s179",
+    "sentenceTemplate": "Pendant que tu ___, je préparais le dîner.",
+    "verbId": "dormir",
+    "correctAnswer": "dormais",
+    "correctTense": "imparfait",
+    "choices": ["dormais", "as dormi", "dormiras", "dormirais"]
+  },
+  {
+    "id": "s180",
+    "sentenceTemplate": "Je ___ que tu viendrais plus tôt.",
+    "verbId": "croire",
+    "correctAnswer": "croyais",
+    "correctTense": "imparfait",
+    "choices": ["croyais", "crois", "croirai", "ai cru"]
+  },
+  {
+    "id": "s181",
+    "sentenceTemplate": "Après qu'il ___ son repas, il est sorti se promener.",
+    "verbId": "finir",
+    "correctAnswer": "a fini",
+    "correctTense": "passe-compose",
+    "choices": ["a fini", "finissait", "finira", "finirait"]
+  },
+  {
+    "id": "s182",
+    "sentenceTemplate": "Si nous ___ plus d'argent, nous achèterions cette maison.",
+    "verbId": "avoir",
+    "correctAnswer": "avions",
+    "correctTense": "imparfait",
+    "choices": ["avions", "avons", "aurons", "aurions"]
+  },
+  {
+    "id": "s183",
+    "sentenceTemplate": "Il est parti sans que je ___ lui dire au revoir.",
+    "verbId": "pouvoir",
+    "correctAnswer": "puisse",
+    "correctTense": "subjonctif",
+    "choices": ["puisse", "peux", "pouvais", "pourrai"]
+  },
+  {
+    "id": "s184",
+    "sentenceTemplate": "Dès que tu ___ la réponse, appelle-moi.",
+    "verbId": "savoir",
+    "correctAnswer": "sauras",
+    "correctTense": "futur-simple",
+    "choices": ["sauras", "sais", "savais", "saurais"]
+  },
+  {
+    "id": "s185",
+    "sentenceTemplate": "Bien qu'il ___ fatigué, il continue de travailler.",
+    "verbId": "etre",
+    "correctAnswer": "soit",
+    "correctTense": "subjonctif",
+    "choices": ["soit", "est", "était", "sera"]
+  },
+  {
+    "id": "s186",
+    "sentenceTemplate": "Si j'___ à ta place, j'accepterais cette offre.",
+    "verbId": "etre",
+    "correctAnswer": "étais",
+    "correctTense": "imparfait",
+    "choices": ["étais", "suis", "serai", "serais"]
+  },
+  {
+    "id": "s187",
+    "sentenceTemplate": "Nous ___ de la chance hier, il faisait beau.",
+    "verbId": "avoir",
+    "correctAnswer": "avons eu",
+    "correctTense": "passe-compose",
+    "choices": ["avons eu", "avions", "aurons", "aurions"]
+  },
+  {
+    "id": "s188",
+    "sentenceTemplate": "Il ___ mieux que tu restes ici ce soir.",
+    "verbId": "falloir",
+    "correctAnswer": "faudrait",
+    "correctTense": "conditionnel",
+    "choices": ["faudrait", "faut", "fallait", "faudra"]
+  },
+  {
+    "id": "s189",
+    "sentenceTemplate": "Quand je ___ grand, je serai astronaute.",
+    "verbId": "etre",
+    "correctAnswer": "serai",
+    "correctTense": "futur-simple",
+    "choices": ["serai", "suis", "étais", "serais"]
+  },
+  {
+    "id": "s190",
+    "sentenceTemplate": "Elle ___ le ménage pendant que les enfants jouaient.",
+    "verbId": "faire",
+    "correctAnswer": "faisait",
+    "correctTense": "imparfait",
+    "choices": ["faisait", "fait", "fera", "a fait"]
+  },
+  {
+    "id": "s191",
+    "sentenceTemplate": "Pourvu qu'il ___ beau demain pour le pique-nique !",
+    "verbId": "faire",
+    "correctAnswer": "fasse",
+    "correctTense": "subjonctif",
+    "choices": ["fasse", "fait", "faisait", "fera"]
+  },
+  {
+    "id": "s192",
+    "sentenceTemplate": "Je lui ai demandé de ___ plus doucement.",
+    "verbId": "parler",
+    "correctAnswer": "parler",
+    "correctTense": "present",
+    "choices": ["parler", "parlé", "parlant", "parle"]
+  },
+  {
+    "id": "s193",
+    "sentenceTemplate": "Nous ___ un long voyage en Afrique l'été dernier.",
+    "verbId": "faire",
+    "correctAnswer": "avons fait",
+    "correctTense": "passe-compose",
+    "choices": ["avons fait", "faisions", "ferons", "ferions"]
+  },
+  {
+    "id": "s194",
+    "sentenceTemplate": "Si elle ___ le bus, elle arrivera à l'heure.",
+    "verbId": "prendre",
+    "correctAnswer": "prend",
+    "correctTense": "present",
+    "choices": ["prend", "prenait", "prendra", "prendrait"]
+  },
+  {
+    "id": "s195",
+    "sentenceTemplate": "Je ___ de finir avant que le professeur revienne.",
+    "verbId": "essayer",
+    "correctAnswer": "essaie",
+    "correctTense": "present",
+    "choices": ["essaie", "essayais", "essaierai", "essaierais"]
+  },
+  {
+    "id": "s196",
+    "sentenceTemplate": "Elle ___ sa clé et ne pouvait pas entrer.",
+    "verbId": "perdre",
+    "correctAnswer": "avait perdu",
+    "correctTense": "imparfait",
+    "choices": ["avait perdu", "perd", "perdra", "perdrait"]
+  },
+  {
+    "id": "s197",
+    "sentenceTemplate": "Quand nous ___ à Paris, nous visiterons la tour Eiffel.",
+    "verbId": "arriver",
+    "correctAnswer": "arriverons",
+    "correctTense": "futur-simple",
+    "choices": ["arriverons", "arrivons", "arrivions", "arriverions"]
+  },
+  {
+    "id": "s198",
+    "sentenceTemplate": "Il ___ à pleuvoir juste au moment où je sortais.",
+    "verbId": "commencer",
+    "correctAnswer": "a commencé",
+    "correctTense": "passe-compose",
+    "choices": ["a commencé", "commençait", "commencera", "commencerait"]
+  },
+  {
+    "id": "s199",
+    "sentenceTemplate": "Avant qu'il ___, ferme toutes les fenêtres.",
+    "verbId": "partir",
+    "correctAnswer": "parte",
+    "correctTense": "subjonctif",
+    "choices": ["parte", "part", "partait", "partira"]
+  },
+  {
+    "id": "s200",
+    "sentenceTemplate": "___ confiance en toi, tu peux réussir !",
+    "verbId": "avoir",
+    "correctAnswer": "Aie",
+    "correctTense": "imperatif",
+    "choices": ["Aie", "As", "Ayez", "Ayons"]
+  }
+]

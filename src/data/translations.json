@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "t001",
+    "english": "I speak French every day.",
+    "french": "Je parle français tous les jours.",
+    "notes": "Présent de l'indicatif, habitude quotidienne"
+  },
+  {
+    "id": "t002",
+    "english": "She is looking for her keys.",
+    "french": "Elle cherche ses clés.",
+    "notes": "Présent de l'indicatif, action en cours"
+  },
+  {
+    "id": "t003",
+    "english": "We have to leave before noon.",
+    "french": "Nous devons partir avant midi.",
+    "notes": "Présent de l'indicatif, devoir + infinitif"
+  },
+  {
+    "id": "t004",
+    "english": "Do you know where the station is?",
+    "french": "Savez-vous où se trouve la gare ?",
+    "notes": "Présent, inversion interrogative avec verbe pronominal"
+  },
+  {
+    "id": "t005",
+    "english": "They want to understand the problem.",
+    "french": "Ils veulent comprendre le problème.",
+    "notes": "Présent, vouloir + infinitif"
+  },
+  {
+    "id": "t006",
+    "english": "I can see the mountains from here.",
+    "french": "Je peux voir les montagnes d'ici.",
+    "notes": "Présent, pouvoir + infinitif"
+  },
+  {
+    "id": "t007",
+    "english": "He takes the bus every morning.",
+    "french": "Il prend le bus chaque matin.",
+    "notes": "Présent de l'indicatif, verbe irrégulier prendre"
+  },
+  {
+    "id": "t008",
+    "english": "We are reading an interesting book.",
+    "french": "Nous lisons un livre intéressant.",
+    "notes": "Présent de l'indicatif, verbe irrégulier lire"
+  },
+  {
+    "id": "t009",
+    "english": "She writes letters to her grandmother.",
+    "french": "Elle écrit des lettres à sa grand-mère.",
+    "notes": "Présent, article partitif avec objet direct pluriel"
+  },
+  {
+    "id": "t010",
+    "english": "I think that this idea is excellent.",
+    "french": "Je pense que cette idée est excellente.",
+    "notes": "Présent, proposition subordonnée avec que"
+  },
+  {
+    "id": "t011",
+    "english": "Do you live near the city center?",
+    "french": "Est-ce que vous habitez près du centre-ville ?",
+    "notes": "Présent, est-ce que interrogatif"
+  },
+  {
+    "id": "t012",
+    "english": "They don't eat meat.",
+    "french": "Ils ne mangent pas de viande.",
+    "notes": "Présent, négation ne...pas avec article partitif qui devient de"
+  },
+  {
+    "id": "t013",
+    "english": "She always arrives on time.",
+    "french": "Elle arrive toujours à l'heure.",
+    "notes": "Présent, placement de l'adverbe toujours"
+  },
+  {
+    "id": "t014",
+    "english": "We are waiting for the results.",
+    "french": "Nous attendons les résultats.",
+    "notes": "Présent, attendre est transitif direct en français"
+  },
+  {
+    "id": "t015",
+    "english": "He often goes to the cinema.",
+    "french": "Il va souvent au cinéma.",
+    "notes": "Présent, aller + contraction au (à + le)"
+  },
+  {
+    "id": "t016",
+    "english": "I don't believe everything he says.",
+    "french": "Je ne crois pas tout ce qu'il dit.",
+    "notes": "Présent, négation avec pronom relatif ce que"
+  },
+  {
+    "id": "t017",
+    "english": "She seems tired today.",
+    "french": "Elle semble fatiguée aujourd'hui.",
+    "notes": "Présent, accord de l'adjectif avec le sujet féminin"
+  },
+  {
+    "id": "t018",
+    "english": "We are learning new things every week.",
+    "french": "Nous apprenons de nouvelles choses chaque semaine.",
+    "notes": "Présent, apprendre conjugué comme prendre"
+  },
+  {
+    "id": "t019",
+    "english": "How much does this cost?",
+    "french": "Combien est-ce que ça coûte ?",
+    "notes": "Présent, mot interrogatif combien"
+  },
+  {
+    "id": "t020",
+    "english": "I remember that day very well.",
+    "french": "Je me souviens très bien de ce jour-là.",
+    "notes": "Présent, verbe pronominal se souvenir de"
+  },
+  {
+    "id": "t021",
+    "english": "She doesn't know anyone here.",
+    "french": "Elle ne connaît personne ici.",
+    "notes": "Présent, négation ne...personne"
+  },
+  {
+    "id": "t022",
+    "english": "They come to visit us every summer.",
+    "french": "Ils viennent nous rendre visite chaque été.",
+    "notes": "Présent, venir + infinitif, expression rendre visite"
+  },
+  {
+    "id": "t023",
+    "english": "I have been studying French for three years.",
+    "french": "J'étudie le français depuis trois ans.",
+    "notes": "Présent avec depuis pour une durée qui continue"
+  },
+  {
+    "id": "t024",
+    "english": "He runs five kilometers every morning.",
+    "french": "Il court cinq kilomètres chaque matin.",
+    "notes": "Présent, verbe irrégulier courir"
+  },
+  {
+    "id": "t025",
+    "english": "What are you doing this weekend?",
+    "french": "Qu'est-ce que tu fais ce week-end ?",
+    "notes": "Présent à valeur de futur proche, tutoiement"
+  },
+  {
+    "id": "t026",
+    "english": "This book belongs to my sister.",
+    "french": "Ce livre appartient à ma sœur.",
+    "notes": "Présent, verbe appartenir à"
+  },
+  {
+    "id": "t027",
+    "english": "We need more time to finish.",
+    "french": "Nous avons besoin de plus de temps pour finir.",
+    "notes": "Présent, expression avoir besoin de"
+  },
+  {
+    "id": "t028",
+    "english": "She holds her coffee cup tightly.",
+    "french": "Elle tient sa tasse de café fermement.",
+    "notes": "Présent, verbe irrégulier tenir"
+  },
+  {
+    "id": "t029",
+    "english": "I promise you that everything will be fine.",
+    "french": "Je te promets que tout ira bien.",
+    "notes": "Présent + futur simple dans la subordonnée"
+  },
+  {
+    "id": "t030",
+    "english": "They follow the instructions carefully.",
+    "french": "Ils suivent les instructions attentivement.",
+    "notes": "Présent, verbe irrégulier suivre"
+  },
+  {
+    "id": "t031",
+    "english": "I visited Paris last summer.",
+    "french": "J'ai visité Paris l'été dernier.",
+    "notes": "Passé composé avec avoir, action ponctuelle passée"
+  },
+  {
+    "id": "t032",
+    "english": "She went to the bakery this morning.",
+    "french": "Elle est allée à la boulangerie ce matin.",
+    "notes": "Passé composé avec être, accord du participe passé au féminin"
+  },
+  {
+    "id": "t033",
+    "english": "We ate at a very good restaurant.",
+    "french": "Nous avons mangé dans un très bon restaurant.",
+    "notes": "Passé composé avec avoir"
+  },
+  {
+    "id": "t034",
+    "english": "They didn't finish their homework.",
+    "french": "Ils n'ont pas fini leurs devoirs.",
+    "notes": "Passé composé négatif, ne...pas autour de l'auxiliaire"
+  },
+  {
+    "id": "t035",
+    "english": "Did you see that movie?",
+    "french": "As-tu vu ce film ?",
+    "notes": "Passé composé interrogatif avec inversion"
+  },
+  {
+    "id": "t036",
+    "english": "He already left.",
+    "french": "Il est déjà parti.",
+    "notes": "Passé composé avec être, placement de déjà"
+  },
+  {
+    "id": "t037",
+    "english": "I understood the lesson right away.",
+    "french": "J'ai compris la leçon tout de suite.",
+    "notes": "Passé composé, participe passé irrégulier de comprendre"
+  },
+  {
+    "id": "t038",
+    "english": "She lost her wallet on the train.",
+    "french": "Elle a perdu son portefeuille dans le train.",
+    "notes": "Passé composé avec avoir, action ponctuelle"
+  },
+  {
+    "id": "t039",
+    "english": "We took a lot of photos during the trip.",
+    "french": "Nous avons pris beaucoup de photos pendant le voyage.",
+    "notes": "Passé composé, participe passé irrégulier de prendre"
+  },
+  {
+    "id": "t040",
+    "english": "They arrived late because of the traffic.",
+    "french": "Ils sont arrivés en retard à cause de la circulation.",
+    "notes": "Passé composé avec être, expression à cause de"
+  },
+  {
+    "id": "t041",
+    "english": "I wrote a long email to my colleague.",
+    "french": "J'ai écrit un long courriel à mon collègue.",
+    "notes": "Passé composé, participe passé irrégulier de écrire"
+  },
+  {
+    "id": "t042",
+    "english": "She was born in Lyon in 1990.",
+    "french": "Elle est née à Lyon en 1990.",
+    "notes": "Passé composé avec être, verbe naître, accord féminin"
+  },
+  {
+    "id": "t043",
+    "english": "He opened the door and went in.",
+    "french": "Il a ouvert la porte et il est entré.",
+    "notes": "Deux passés composés : avoir (ouvrir) et être (entrer)"
+  },
+  {
+    "id": "t044",
+    "english": "We spent three weeks in the south of France.",
+    "french": "Nous avons passé trois semaines dans le sud de la France.",
+    "notes": "Passé composé, passer au sens de spend time"
+  },
+  {
+    "id": "t045",
+    "english": "I read that article yesterday.",
+    "french": "J'ai lu cet article hier.",
+    "notes": "Passé composé, participe passé irrégulier de lire"
+  },
+  {
+    "id": "t046",
+    "english": "She made a chocolate cake for the party.",
+    "french": "Elle a fait un gâteau au chocolat pour la fête.",
+    "notes": "Passé composé, participe passé irrégulier de faire"
+  },
+  {
+    "id": "t047",
+    "english": "Did you receive my message?",
+    "french": "Avez-vous reçu mon message ?",
+    "notes": "Passé composé interrogatif, participe passé avec cédille"
+  },
+  {
+    "id": "t048",
+    "english": "They learned the truth too late.",
+    "french": "Ils ont appris la vérité trop tard.",
+    "notes": "Passé composé, participe passé irrégulier de apprendre"
+  },
+  {
+    "id": "t049",
+    "english": "I never said that.",
+    "french": "Je n'ai jamais dit ça.",
+    "notes": "Passé composé négatif avec ne...jamais"
+  },
+  {
+    "id": "t050",
+    "english": "She came back from her vacation yesterday.",
+    "french": "Elle est revenue de ses vacances hier.",
+    "notes": "Passé composé avec être, revenir, accord féminin"
+  },
+  {
+    "id": "t051",
+    "english": "He found a new job last month.",
+    "french": "Il a trouvé un nouvel emploi le mois dernier.",
+    "notes": "Passé composé, nouvel devant voyelle"
+  },
+  {
+    "id": "t052",
+    "english": "We met at a conference two years ago.",
+    "french": "Nous nous sommes rencontrés à une conférence il y a deux ans.",
+    "notes": "Passé composé pronominal avec être, expression il y a"
+  },
+  {
+    "id": "t053",
+    "english": "I had to call the doctor.",
+    "french": "J'ai dû appeler le médecin.",
+    "notes": "Passé composé de devoir, participe passé avec accent circonflexe"
+  },
+  {
+    "id": "t054",
+    "english": "She chose the red dress.",
+    "french": "Elle a choisi la robe rouge.",
+    "notes": "Passé composé, adjectif de couleur après le nom"
+  },
+  {
+    "id": "t055",
+    "english": "They put the books on the table.",
+    "french": "Ils ont mis les livres sur la table.",
+    "notes": "Passé composé, participe passé irrégulier de mettre"
+  },
+  {
+    "id": "t056",
+    "english": "I ran to catch the bus.",
+    "french": "J'ai couru pour attraper le bus.",
+    "notes": "Passé composé, pour + infinitif exprime le but"
+  },
+  {
+    "id": "t057",
+    "english": "He drank all the water.",
+    "french": "Il a bu toute l'eau.",
+    "notes": "Passé composé, participe passé irrégulier de boire"
+  },
+  {
+    "id": "t058",
+    "english": "We saw a beautiful sunset on the beach.",
+    "french": "Nous avons vu un beau coucher de soleil sur la plage.",
+    "notes": "Passé composé, beau devant consonne"
+  },
+  {
+    "id": "t059",
+    "english": "She told me an incredible story.",
+    "french": "Elle m'a raconté une histoire incroyable.",
+    "notes": "Passé composé, pronom COI placé avant l'auxiliaire"
+  },
+  {
+    "id": "t060",
+    "english": "I was able to solve the problem myself.",
+    "french": "J'ai pu résoudre le problème moi-même.",
+    "notes": "Passé composé de pouvoir + infinitif"
+  },
+  {
+    "id": "t061",
+    "english": "When I was young, I used to play in the garden.",
+    "french": "Quand j'étais jeune, je jouais dans le jardin.",
+    "notes": "Imparfait, habitude dans le passé"
+  },
+  {
+    "id": "t062",
+    "english": "She used to live in a small village.",
+    "french": "Elle habitait dans un petit village.",
+    "notes": "Imparfait, état ou situation dans le passé"
+  },
+  {
+    "id": "t063",
+    "english": "We were eating dinner when the phone rang.",
+    "french": "Nous mangions le dîner quand le téléphone a sonné.",
+    "notes": "Imparfait (action en cours) + passé composé (interruption)"
+  },
+  {
+    "id": "t064",
+    "english": "It was raining and the streets were empty.",
+    "french": "Il pleuvait et les rues étaient vides.",
+    "notes": "Imparfait, description d'une scène passée"
+  },
+  {
+    "id": "t065",
+    "english": "He didn't know what to do.",
+    "french": "Il ne savait pas quoi faire.",
+    "notes": "Imparfait négatif, savoir à l'imparfait pour un état mental"
+  },
+  {
+    "id": "t066",
+    "english": "They always took the same road.",
+    "french": "Ils prenaient toujours le même chemin.",
+    "notes": "Imparfait, habitude répétée dans le passé"
+  },
+  {
+    "id": "t067",
+    "english": "I thought you were coming with us.",
+    "french": "Je pensais que tu venais avec nous.",
+    "notes": "Imparfait, concordance des temps avec que"
+  },
+  {
+    "id": "t068",
+    "english": "She had long hair when she was a child.",
+    "french": "Elle avait les cheveux longs quand elle était enfant.",
+    "notes": "Imparfait, description physique passée, article défini avec parties du corps"
+  },
+  {
+    "id": "t069",
+    "english": "Every Sunday, we would go to the market.",
+    "french": "Chaque dimanche, nous allions au marché.",
+    "notes": "Imparfait d'habitude, would au sens habituel"
+  },
+  {
+    "id": "t070",
+    "english": "The children were playing outside while it was snowing.",
+    "french": "Les enfants jouaient dehors pendant qu'il neigeait.",
+    "notes": "Imparfait, deux actions simultanées dans le passé"
+  },
+  {
+    "id": "t071",
+    "english": "I used to read before going to sleep.",
+    "french": "Je lisais avant de m'endormir.",
+    "notes": "Imparfait d'habitude, avant de + infinitif"
+  },
+  {
+    "id": "t072",
+    "english": "She seemed happy at that time.",
+    "french": "Elle semblait heureuse à cette époque-là.",
+    "notes": "Imparfait, état émotionnel passé"
+  },
+  {
+    "id": "t073",
+    "english": "We didn't understand why he was angry.",
+    "french": "Nous ne comprenions pas pourquoi il était en colère.",
+    "notes": "Imparfait négatif, expression être en colère"
+  },
+  {
+    "id": "t074",
+    "english": "He wanted to become a doctor.",
+    "french": "Il voulait devenir médecin.",
+    "notes": "Imparfait, pas d'article devant la profession après devenir"
+  },
+  {
+    "id": "t075",
+    "english": "They were waiting for the train for an hour.",
+    "french": "Ils attendaient le train depuis une heure.",
+    "notes": "Imparfait avec depuis, action en cours dans le passé"
+  },
+  {
+    "id": "t076",
+    "english": "I was afraid of the dark when I was little.",
+    "french": "J'avais peur du noir quand j'étais petit.",
+    "notes": "Imparfait, expression avoir peur de"
+  },
+  {
+    "id": "t077",
+    "english": "She was always singing in the shower.",
+    "french": "Elle chantait toujours sous la douche.",
+    "notes": "Imparfait, habitude caractéristique"
+  },
+  {
+    "id": "t078",
+    "english": "We used to see each other every weekend.",
+    "french": "Nous nous voyions chaque week-end.",
+    "notes": "Imparfait pronominal, double i dans voyions"
+  },
+  {
+    "id": "t079",
+    "english": "The house was big and had a beautiful garden.",
+    "french": "La maison était grande et avait un beau jardin.",
+    "notes": "Imparfait, description d'un lieu"
+  },
+  {
+    "id": "t080",
+    "english": "At that moment, I was holding his hand.",
+    "french": "À ce moment-là, je tenais sa main.",
+    "notes": "Imparfait, verbe irrégulier tenir, action en cours"
+  },
+  {
+    "id": "t081",
+    "english": "He never believed what they were saying.",
+    "french": "Il ne croyait jamais ce qu'ils disaient.",
+    "notes": "Imparfait négatif, ne...jamais, pronom relatif ce que"
+  },
+  {
+    "id": "t082",
+    "english": "I knew everyone in the neighborhood.",
+    "french": "Je connaissais tout le monde dans le quartier.",
+    "notes": "Imparfait de connaître, état de connaissance"
+  },
+  {
+    "id": "t083",
+    "english": "She was wearing a blue scarf.",
+    "french": "Elle portait une écharpe bleue.",
+    "notes": "Imparfait, description vestimentaire"
+  },
+  {
+    "id": "t084",
+    "english": "We could hear the music from across the street.",
+    "french": "Nous pouvions entendre la musique de l'autre côté de la rue.",
+    "notes": "Imparfait de pouvoir, capacité dans le passé"
+  },
+  {
+    "id": "t085",
+    "english": "There used to be a fountain in this square.",
+    "french": "Il y avait une fontaine sur cette place.",
+    "notes": "Imparfait de il y a, existence passée"
+  },
+  {
+    "id": "t086",
+    "english": "I loved spending my summers at my grandparents' house.",
+    "french": "J'adorais passer mes étés chez mes grands-parents.",
+    "notes": "Imparfait, préposition chez + personnes"
+  },
+  {
+    "id": "t087",
+    "english": "He used to run every evening after work.",
+    "french": "Il courait tous les soirs après le travail.",
+    "notes": "Imparfait d'habitude, verbe irrégulier courir"
+  },
+  {
+    "id": "t088",
+    "english": "They were talking quietly so as not to wake the baby.",
+    "french": "Ils parlaient doucement pour ne pas réveiller le bébé.",
+    "notes": "Imparfait, pour ne pas + infinitif (négation de but)"
+  },
+  {
+    "id": "t089",
+    "english": "She was following a cooking class at the time.",
+    "french": "Elle suivait un cours de cuisine à cette époque.",
+    "notes": "Imparfait, suivre un cours"
+  },
+  {
+    "id": "t090",
+    "english": "It was cold and we didn't have any blankets.",
+    "french": "Il faisait froid et nous n'avions pas de couvertures.",
+    "notes": "Imparfait, il fait + météo, pas de devant nom en contexte négatif"
+  },
+  {
+    "id": "t091",
+    "english": "I will call you tomorrow morning.",
+    "french": "Je t'appellerai demain matin.",
+    "notes": "Futur simple, doublement du l dans appeler au futur"
+  },
+  {
+    "id": "t092",
+    "english": "She will come to the meeting next week.",
+    "french": "Elle viendra à la réunion la semaine prochaine.",
+    "notes": "Futur simple irrégulier de venir"
+  },
+  {
+    "id": "t093",
+    "english": "We will have to make a decision soon.",
+    "french": "Nous devrons prendre une décision bientôt.",
+    "notes": "Futur simple de devoir, radical irrégulier devr-"
+  },
+  {
+    "id": "t094",
+    "english": "They will leave for Spain in July.",
+    "french": "Ils partiront en Espagne en juillet.",
+    "notes": "Futur simple de partir, en devant pays féminin"
+  },
+  {
+    "id": "t095",
+    "english": "Will you be able to help me with this project?",
+    "french": "Pourras-tu m'aider avec ce projet ?",
+    "notes": "Futur simple interrogatif de pouvoir, inversion"
+  },
+  {
+    "id": "t096",
+    "english": "He will know the results next Monday.",
+    "french": "Il saura les résultats lundi prochain.",
+    "notes": "Futur simple irrégulier de savoir, radical saur-"
+  },
+  {
+    "id": "t097",
+    "english": "I will never forget this moment.",
+    "french": "Je n'oublierai jamais ce moment.",
+    "notes": "Futur simple négatif avec ne...jamais"
+  },
+  {
+    "id": "t098",
+    "english": "She will send you the documents by email.",
+    "french": "Elle t'enverra les documents par courriel.",
+    "notes": "Futur simple de envoyer, radical irrégulier enverr-"
+  },
+  {
+    "id": "t099",
+    "english": "We will see each other again at Christmas.",
+    "french": "Nous nous reverrons à Noël.",
+    "notes": "Futur simple pronominal de revoir, radical irrégulier"
+  },
+  {
+    "id": "t100",
+    "english": "It will be necessary to find another solution.",
+    "french": "Il faudra trouver une autre solution.",
+    "notes": "Futur simple de falloir, verbe impersonnel"
+  },
+  {
+    "id": "t101",
+    "english": "They will build a new hospital in this area.",
+    "french": "Ils construiront un nouvel hôpital dans ce quartier.",
+    "notes": "Futur simple, nouvel devant h muet"
+  },
+  {
+    "id": "t102",
+    "english": "I will do my best to finish on time.",
+    "french": "Je ferai de mon mieux pour finir à temps.",
+    "notes": "Futur simple irrégulier de faire, expression faire de son mieux"
+  },
+  {
+    "id": "t103",
+    "english": "She will become a great lawyer someday.",
+    "french": "Elle deviendra une grande avocate un jour.",
+    "notes": "Futur simple de devenir, féminisation du métier"
+  },
+  {
+    "id": "t104",
+    "english": "There will be a lot of people at the concert.",
+    "french": "Il y aura beaucoup de monde au concert.",
+    "notes": "Futur simple de il y a, monde au singulier en français"
+  },
+  {
+    "id": "t105",
+    "english": "We will go to the beach if the weather is nice.",
+    "french": "Nous irons à la plage s'il fait beau.",
+    "notes": "Futur simple dans la principale, présent après si"
+  },
+  {
+    "id": "t106",
+    "english": "He will have enough time to prepare.",
+    "french": "Il aura assez de temps pour se préparer.",
+    "notes": "Futur simple irrégulier de avoir, radical aur-"
+  },
+  {
+    "id": "t107",
+    "english": "I will take care of everything.",
+    "french": "Je m'occuperai de tout.",
+    "notes": "Futur simple pronominal, s'occuper de"
+  },
+  {
+    "id": "t108",
+    "english": "She will be thirty years old next month.",
+    "french": "Elle aura trente ans le mois prochain.",
+    "notes": "Futur simple, avoir + âge en français"
+  },
+  {
+    "id": "t109",
+    "english": "They will come back as soon as possible.",
+    "french": "Ils reviendront dès que possible.",
+    "notes": "Futur simple de revenir"
+  },
+  {
+    "id": "t110",
+    "english": "You will understand later.",
+    "french": "Tu comprendras plus tard.",
+    "notes": "Futur simple de comprendre"
+  },
+  {
+    "id": "t111",
+    "english": "We will run in the park tomorrow.",
+    "french": "Nous courrons dans le parc demain.",
+    "notes": "Futur simple de courir, radical irrégulier courr-"
+  },
+  {
+    "id": "t112",
+    "english": "It will rain all week according to the forecast.",
+    "french": "Il pleuvra toute la semaine d'après les prévisions.",
+    "notes": "Futur simple de pleuvoir, verbe impersonnel"
+  },
+  {
+    "id": "t113",
+    "english": "I will hold the door open for you.",
+    "french": "Je tiendrai la porte ouverte pour toi.",
+    "notes": "Futur simple de tenir, radical irrégulier tiendr-"
+  },
+  {
+    "id": "t114",
+    "english": "She will want to see the results herself.",
+    "french": "Elle voudra voir les résultats elle-même.",
+    "notes": "Futur simple de vouloir, radical irrégulier voudr-"
+  },
+  {
+    "id": "t115",
+    "english": "We will receive a response within a week.",
+    "french": "Nous recevrons une réponse dans la semaine.",
+    "notes": "Futur simple de recevoir, radical irrégulier recevr-"
+  },
+  {
+    "id": "t116",
+    "english": "I would like a coffee, please.",
+    "french": "Je voudrais un café, s'il vous plaît.",
+    "notes": "Conditionnel de politesse de vouloir"
+  },
+  {
+    "id": "t117",
+    "english": "If I had more time, I would travel around the world.",
+    "french": "Si j'avais plus de temps, je voyagerais autour du monde.",
+    "notes": "Conditionnel présent, hypothèse avec si + imparfait"
+  },
+  {
+    "id": "t118",
+    "english": "She would prefer to stay at home tonight.",
+    "french": "Elle préférerait rester à la maison ce soir.",
+    "notes": "Conditionnel de politesse de préférer"
+  },
+  {
+    "id": "t119",
+    "english": "Could you repeat that, please?",
+    "french": "Pourriez-vous répéter, s'il vous plaît ?",
+    "notes": "Conditionnel de politesse avec inversion, vouvoiement"
+  },
+  {
+    "id": "t120",
+    "english": "If we left now, we would arrive on time.",
+    "french": "Si nous partions maintenant, nous arriverions à l'heure.",
+    "notes": "Conditionnel présent, si + imparfait + conditionnel"
+  },
+  {
+    "id": "t121",
+    "english": "He said he would come to the dinner.",
+    "french": "Il a dit qu'il viendrait au dîner.",
+    "notes": "Conditionnel comme futur dans le passé"
+  },
+  {
+    "id": "t122",
+    "english": "I would be happy to help you.",
+    "french": "Je serais ravi de vous aider.",
+    "notes": "Conditionnel de politesse de être"
+  },
+  {
+    "id": "t123",
+    "english": "If it weren't raining, we could go for a walk.",
+    "french": "S'il ne pleuvait pas, nous pourrions nous promener.",
+    "notes": "Conditionnel, hypothèse irréelle présente, se promener"
+  },
+  {
+    "id": "t124",
+    "english": "She wouldn't do that without a good reason.",
+    "french": "Elle ne ferait pas ça sans une bonne raison.",
+    "notes": "Conditionnel négatif de faire"
+  },
+  {
+    "id": "t125",
+    "english": "What would you do in my place?",
+    "french": "Que feriez-vous à ma place ?",
+    "notes": "Conditionnel interrogatif avec inversion"
+  },
+  {
+    "id": "t126",
+    "english": "If he studied more, he would get better grades.",
+    "french": "S'il étudiait davantage, il aurait de meilleures notes.",
+    "notes": "Conditionnel, si + imparfait, comparatif irrégulier meilleur"
+  },
+  {
+    "id": "t127",
+    "english": "I would go to Japan if I could afford it.",
+    "french": "J'irais au Japon si je pouvais me le permettre.",
+    "notes": "Conditionnel de aller, radical irrégulier ir-"
+  },
+  {
+    "id": "t128",
+    "english": "We would need at least three more days.",
+    "french": "Nous aurions besoin d'au moins trois jours supplémentaires.",
+    "notes": "Conditionnel, expression avoir besoin de"
+  },
+  {
+    "id": "t129",
+    "english": "They said they would call us back.",
+    "french": "Ils ont dit qu'ils nous rappelleraient.",
+    "notes": "Conditionnel, futur dans le passé, discours indirect"
+  },
+  {
+    "id": "t130",
+    "english": "If I were you, I would accept that offer.",
+    "french": "Si j'étais toi, j'accepterais cette offre.",
+    "notes": "Conditionnel, conseil avec si j'étais"
+  },
+  {
+    "id": "t131",
+    "english": "She would love to learn to play the piano.",
+    "french": "Elle aimerait apprendre à jouer du piano.",
+    "notes": "Conditionnel, jouer de + instrument avec contraction"
+  },
+  {
+    "id": "t132",
+    "english": "It would be better to wait a little longer.",
+    "french": "Il vaudrait mieux attendre encore un peu.",
+    "notes": "Conditionnel impersonnel, valoir mieux + infinitif"
+  },
+  {
+    "id": "t133",
+    "english": "I would never have believed it possible.",
+    "french": "Je n'aurais jamais cru cela possible.",
+    "notes": "Conditionnel passé, ne...jamais, participe passé de croire"
+  },
+  {
+    "id": "t134",
+    "english": "According to the news, the president would resign tomorrow.",
+    "french": "Selon les nouvelles, le président démissionnerait demain.",
+    "notes": "Conditionnel journalistique, information non confirmée"
+  },
+  {
+    "id": "t135",
+    "english": "If they knew the truth, they would be shocked.",
+    "french": "S'ils connaissaient la vérité, ils seraient choqués.",
+    "notes": "Conditionnel, si + imparfait"
+  },
+  {
+    "id": "t136",
+    "english": "Would you mind opening the window?",
+    "french": "Est-ce que cela vous dérangerait d'ouvrir la fenêtre ?",
+    "notes": "Conditionnel de politesse, déranger + de + infinitif"
+  },
+  {
+    "id": "t137",
+    "english": "We should leave earlier to avoid the traffic.",
+    "french": "Nous devrions partir plus tôt pour éviter la circulation.",
+    "notes": "Conditionnel de conseil de devoir"
+  },
+  {
+    "id": "t138",
+    "english": "He would rather read a book than watch television.",
+    "french": "Il préférerait lire un livre plutôt que regarder la télévision.",
+    "notes": "Conditionnel, plutôt que + infinitif"
+  },
+  {
+    "id": "t139",
+    "english": "If I could choose, I would live by the sea.",
+    "french": "Si je pouvais choisir, je vivrais au bord de la mer.",
+    "notes": "Conditionnel de vivre, expression au bord de"
+  },
+  {
+    "id": "t140",
+    "english": "You should see a doctor about that.",
+    "french": "Tu devrais consulter un médecin pour ça.",
+    "notes": "Conditionnel de conseil, devoir + infinitif"
+  },
+  {
+    "id": "t141",
+    "english": "I want him to come with us.",
+    "french": "Je veux qu'il vienne avec nous.",
+    "notes": "Subjonctif après vouloir que, venir au subjonctif"
+  },
+  {
+    "id": "t142",
+    "english": "It is important that she understands the rules.",
+    "french": "Il est important qu'elle comprenne les règles.",
+    "notes": "Subjonctif après il est important que"
+  },
+  {
+    "id": "t143",
+    "english": "I don't think he can do it alone.",
+    "french": "Je ne pense pas qu'il puisse le faire seul.",
+    "notes": "Subjonctif après ne pas penser que, pouvoir au subjonctif"
+  },
+  {
+    "id": "t144",
+    "english": "We must leave before it gets dark.",
+    "french": "Il faut que nous partions avant qu'il fasse nuit.",
+    "notes": "Subjonctif après il faut que et avant que"
+  },
+  {
+    "id": "t145",
+    "english": "Although she is tired, she keeps working.",
+    "french": "Bien qu'elle soit fatiguée, elle continue à travailler.",
+    "notes": "Subjonctif après bien que, être au subjonctif"
+  },
+  {
+    "id": "t146",
+    "english": "I am happy that you are here.",
+    "french": "Je suis content que tu sois là.",
+    "notes": "Subjonctif après une expression de sentiment"
+  },
+  {
+    "id": "t147",
+    "english": "It is necessary that they know the truth.",
+    "french": "Il est nécessaire qu'ils sachent la vérité.",
+    "notes": "Subjonctif après il est nécessaire que, savoir au subjonctif"
+  },
+  {
+    "id": "t148",
+    "english": "I doubt that he will come on time.",
+    "french": "Je doute qu'il vienne à l'heure.",
+    "notes": "Subjonctif après douter que"
+  },
+  {
+    "id": "t149",
+    "english": "She is afraid that we might forget her birthday.",
+    "french": "Elle a peur que nous oubliions son anniversaire.",
+    "notes": "Subjonctif après avoir peur que, double i dans oubliions"
+  },
+  {
+    "id": "t150",
+    "english": "It is the most beautiful city that I have ever seen.",
+    "french": "C'est la plus belle ville que j'aie jamais vue.",
+    "notes": "Subjonctif après un superlatif, accord du participe passé avec que (féminin)"
+  },
+  {
+    "id": "t151",
+    "english": "Unless you have a better idea, we will follow this plan.",
+    "french": "À moins que tu aies une meilleure idée, nous suivrons ce plan.",
+    "notes": "Subjonctif après à moins que"
+  },
+  {
+    "id": "t152",
+    "english": "I don't want her to be sad.",
+    "french": "Je ne veux pas qu'elle soit triste.",
+    "notes": "Subjonctif après ne pas vouloir que"
+  },
+  {
+    "id": "t153",
+    "english": "We are looking for someone who can speak three languages.",
+    "french": "Nous cherchons quelqu'un qui puisse parler trois langues.",
+    "notes": "Subjonctif dans une relative exprimant un souhait, incertitude"
+  },
+  {
+    "id": "t154",
+    "english": "It is possible that she has already left.",
+    "french": "Il est possible qu'elle soit déjà partie.",
+    "notes": "Subjonctif passé après il est possible que"
+  },
+  {
+    "id": "t155",
+    "english": "He works hard so that his family can live well.",
+    "french": "Il travaille dur pour que sa famille puisse bien vivre.",
+    "notes": "Subjonctif après pour que (but)"
+  },
+  {
+    "id": "t156",
+    "english": "I am surprised that you didn't know that.",
+    "french": "Je suis surpris que tu ne saches pas cela.",
+    "notes": "Subjonctif après être surpris que"
+  },
+  {
+    "id": "t157",
+    "english": "Whether he likes it or not, he has to do it.",
+    "french": "Que cela lui plaise ou non, il doit le faire.",
+    "notes": "Subjonctif dans une concessive, plaire au subjonctif"
+  },
+  {
+    "id": "t158",
+    "english": "It is the only person who truly understands me.",
+    "french": "C'est la seule personne qui me comprenne vraiment.",
+    "notes": "Subjonctif après seul dans une relative restrictive"
+  },
+  {
+    "id": "t159",
+    "english": "We must act before it is too late.",
+    "french": "Il faut que nous agissions avant qu'il ne soit trop tard.",
+    "notes": "Subjonctif après il faut que et avant que, ne explétif"
+  },
+  {
+    "id": "t160",
+    "english": "I regret that he cannot come to the wedding.",
+    "french": "Je regrette qu'il ne puisse pas venir au mariage.",
+    "notes": "Subjonctif après regretter que"
+  },
+  {
+    "id": "t161",
+    "english": "She is waiting until everyone is ready.",
+    "french": "Elle attend que tout le monde soit prêt.",
+    "notes": "Subjonctif après attendre que"
+  },
+  {
+    "id": "t162",
+    "english": "It is better that you do it yourself.",
+    "french": "Il vaut mieux que tu le fasses toi-même.",
+    "notes": "Subjonctif après il vaut mieux que, faire au subjonctif"
+  },
+  {
+    "id": "t163",
+    "english": "I want you to have a good time.",
+    "french": "Je veux que vous passiez un bon moment.",
+    "notes": "Subjonctif après vouloir que, passer au subjonctif"
+  },
+  {
+    "id": "t164",
+    "english": "Although he is rich, he lives simply.",
+    "french": "Bien qu'il soit riche, il vit simplement.",
+    "notes": "Subjonctif après bien que, vivre au présent"
+  },
+  {
+    "id": "t165",
+    "english": "I don't believe that this is the right answer.",
+    "french": "Je ne crois pas que ce soit la bonne réponse.",
+    "notes": "Subjonctif après ne pas croire que"
+  },
+  {
+    "id": "t166",
+    "english": "Close the door behind you.",
+    "french": "Fermez la porte derrière vous.",
+    "notes": "Impératif, vouvoiement"
+  },
+  {
+    "id": "t167",
+    "english": "Don't worry about that.",
+    "french": "Ne t'inquiète pas pour ça.",
+    "notes": "Impératif négatif pronominal, tutoiement"
+  },
+  {
+    "id": "t168",
+    "english": "Let's go to the park!",
+    "french": "Allons au parc !",
+    "notes": "Impératif première personne du pluriel"
+  },
+  {
+    "id": "t169",
+    "english": "Listen to me carefully.",
+    "french": "Écoute-moi attentivement.",
+    "notes": "Impératif avec pronom tonique après le verbe"
+  },
+  {
+    "id": "t170",
+    "english": "Don't eat too much sugar.",
+    "french": "Ne mange pas trop de sucre.",
+    "notes": "Impératif négatif, trop de + nom"
+  },
+  {
+    "id": "t171",
+    "english": "Please have a seat.",
+    "french": "Veuillez vous asseoir.",
+    "notes": "Impératif de politesse, vouloir au subjonctif comme impératif"
+  },
+  {
+    "id": "t172",
+    "english": "Call me as soon as you arrive.",
+    "french": "Appelle-moi dès que tu arrives.",
+    "notes": "Impératif avec pronom complément, dès que + indicatif"
+  },
+  {
+    "id": "t173",
+    "english": "Let's not waste time.",
+    "french": "Ne perdons pas de temps.",
+    "notes": "Impératif négatif première personne du pluriel"
+  },
+  {
+    "id": "t174",
+    "english": "Take your time, there's no rush.",
+    "french": "Prends ton temps, rien ne presse.",
+    "notes": "Impératif de prendre, tutoiement"
+  },
+  {
+    "id": "t175",
+    "english": "Be patient, the results will come.",
+    "french": "Sois patient, les résultats viendront.",
+    "notes": "Impératif irrégulier de être"
+  },
+  {
+    "id": "t176",
+    "english": "Tell me what you think about it.",
+    "french": "Dis-moi ce que tu en penses.",
+    "notes": "Impératif irrégulier de dire, pronom en"
+  },
+  {
+    "id": "t177",
+    "english": "Don't touch that, it's hot!",
+    "french": "Ne touche pas à ça, c'est chaud !",
+    "notes": "Impératif négatif, toucher à qqch"
+  },
+  {
+    "id": "t178",
+    "english": "Let's make the most of this beautiful day.",
+    "french": "Profitons de cette belle journée.",
+    "notes": "Impératif, profiter de, belle devant nom féminin"
+  },
+  {
+    "id": "t179",
+    "english": "Come here and look at this.",
+    "french": "Viens ici et regarde ça.",
+    "notes": "Impératif, deux verbes coordonnés, tutoiement"
+  },
+  {
+    "id": "t180",
+    "english": "Don't forget to bring your passport.",
+    "french": "N'oublie pas d'apporter ton passeport.",
+    "notes": "Impératif négatif, oublier de + infinitif"
+  },
+  {
+    "id": "t181",
+    "english": "When I arrived, she had already left.",
+    "french": "Quand je suis arrivé, elle était déjà partie.",
+    "notes": "Passé composé + plus-que-parfait, antériorité"
+  },
+  {
+    "id": "t182",
+    "english": "I was watching TV when she called me.",
+    "french": "Je regardais la télévision quand elle m'a appelé.",
+    "notes": "Imparfait (action en cours) + passé composé (interruption)"
+  },
+  {
+    "id": "t183",
+    "english": "If I had known, I would have come earlier.",
+    "french": "Si j'avais su, je serais venu plus tôt.",
+    "notes": "Plus-que-parfait + conditionnel passé, hypothèse irréelle passée"
+  },
+  {
+    "id": "t184",
+    "english": "She told me that she would visit us the following week.",
+    "french": "Elle m'a dit qu'elle nous rendrait visite la semaine suivante.",
+    "notes": "Passé composé + conditionnel (futur dans le passé), discours indirect"
+  },
+  {
+    "id": "t185",
+    "english": "He used to work here before he moved to Paris.",
+    "french": "Il travaillait ici avant de déménager à Paris.",
+    "notes": "Imparfait + infinitif passé avec avant de"
+  },
+  {
+    "id": "t186",
+    "english": "I think she will succeed because she works very hard.",
+    "french": "Je pense qu'elle réussira parce qu'elle travaille très dur.",
+    "notes": "Présent + futur simple + présent, trois propositions"
+  },
+  {
+    "id": "t187",
+    "english": "As soon as I finish this task, I will help you.",
+    "french": "Dès que j'aurai fini cette tâche, je t'aiderai.",
+    "notes": "Futur antérieur + futur simple, antériorité future"
+  },
+  {
+    "id": "t188",
+    "english": "He was sleeping while his wife was preparing breakfast.",
+    "french": "Il dormait pendant que sa femme préparait le petit-déjeuner.",
+    "notes": "Deux imparfaits simultanés, pendant que"
+  },
+  {
+    "id": "t189",
+    "english": "If you study regularly, you will improve quickly.",
+    "french": "Si tu étudies régulièrement, tu progresseras rapidement.",
+    "notes": "Présent après si + futur simple dans la principale"
+  },
+  {
+    "id": "t190",
+    "english": "They left the restaurant after they had paid the bill.",
+    "french": "Ils ont quitté le restaurant après avoir payé l'addition.",
+    "notes": "Passé composé + infinitif passé avec après"
+  },
+  {
+    "id": "t191",
+    "english": "I didn't know that you had already read this book.",
+    "french": "Je ne savais pas que tu avais déjà lu ce livre.",
+    "notes": "Imparfait + plus-que-parfait, concordance des temps"
+  },
+  {
+    "id": "t192",
+    "english": "She has been living in France for five years and she loves it.",
+    "french": "Elle vit en France depuis cinq ans et elle adore ça.",
+    "notes": "Présent avec depuis + présent, durée qui continue"
+  },
+  {
+    "id": "t193",
+    "english": "When you arrive, call me and I will come pick you up.",
+    "french": "Quand tu arriveras, appelle-moi et je viendrai te chercher.",
+    "notes": "Futur simple + impératif + futur simple"
+  },
+  {
+    "id": "t194",
+    "english": "He wanted to go out but it was raining too hard.",
+    "french": "Il voulait sortir mais il pleuvait trop fort.",
+    "notes": "Deux imparfaits, opposition avec mais"
+  },
+  {
+    "id": "t195",
+    "english": "She said she was sorry and that she wouldn't do it again.",
+    "french": "Elle a dit qu'elle était désolée et qu'elle ne le ferait plus.",
+    "notes": "Passé composé + imparfait + conditionnel, discours indirect"
+  },
+  {
+    "id": "t196",
+    "english": "I was reading the newspaper when I found an article about our city.",
+    "french": "Je lisais le journal quand j'ai trouvé un article sur notre ville.",
+    "notes": "Imparfait (cadre) + passé composé (événement soudain)"
+  },
+  {
+    "id": "t197",
+    "english": "If she had listened to me, she wouldn't have made that mistake.",
+    "french": "Si elle m'avait écouté, elle n'aurait pas fait cette erreur.",
+    "notes": "Plus-que-parfait + conditionnel passé, regret"
+  },
+  {
+    "id": "t198",
+    "english": "Take this medicine three times a day until you feel better.",
+    "french": "Prenez ce médicament trois fois par jour jusqu'à ce que vous vous sentiez mieux.",
+    "notes": "Impératif + subjonctif après jusqu'à ce que"
+  },
+  {
+    "id": "t199",
+    "english": "I hope that tomorrow will be a better day and that the sun will shine.",
+    "french": "J'espère que demain sera un meilleur jour et que le soleil brillera.",
+    "notes": "Présent + futur simple après espérer que (indicatif, pas subjonctif)"
+  },
+  {
+    "id": "t200",
+    "english": "Even though we were tired, we decided to keep walking until we reached the summit.",
+    "french": "Bien que nous fussions fatigués, nous avons décidé de continuer à marcher jusqu'à ce que nous atteignions le sommet.",
+    "notes": "Subjonctif imparfait (registre soutenu) + passé composé + subjonctif présent"
+  }
+]
